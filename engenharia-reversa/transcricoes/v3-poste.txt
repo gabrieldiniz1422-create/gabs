@@ -1,0 +1,65 @@
+lang=pt
+[  0.00-  4.04] Se você coloca colunas de concreto no chão e passa um fio de eletricidade por cima,
+[  4.24-  7.76] você não tem iluminação em casa, você tem um show de luzes no bairro.
+[  9.68- 12.54] Isso porque, se o fio encosta direto no concreto,
+[ 12.96- 15.32] a eletricidade passa pela coluna até o chão.
+[ 15.64- 17.16] E você vira um aparelho elétrico.
+[ 17.98- 20.60] Então você prende o fio numa peça de porcelana
+[ 20.60- 23.00] que não deixa a eletricidade passar pro poste.
+[ 23.30- 24.32] Esse é o isolador.
+[ 24.80- 26.52] Mas agora bate um vento forte
+[ 26.52- 29.64] e a coluna só apoiada no chão vai direto pro seu pelhado.
+[ 31.30- 33.84] Então você deixa um pedaço do poste enterrado.
+[ 34.20- 35.42] Agora, quando tem ventania,
+[ 35.72- 38.04] a parte enterrada impede que a de cima caia.
+[ 38.62- 39.76] Esse é o poste.
+[ 39.96- 41.96] Agora você liga esse fio numa lâmpada,
+[ 42.12- 43.20] mas ela não acende.
+[ 43.54- 46.04] E é aqui que muita gente entende errado o que acontece.
+[ 46.76- 50.14] Acontece que a usina não manda partículas elétricas até a sua casa.
+[ 50.42- 52.34] Essas partículas, que se chamam elétrons,
+[ 52.62- 53.90] já estão dentro dos fios.
+[ 53.90- 56.52] O que a usina faz é criar um campo invisível
+[ 56.52- 58.50] que puxa ou empurra esses elétrons.
+[ 58.76- 60.12] Esse é o campo elétrico.
+[ 60.66- 63.74] Mas agora, os elétrons na sua lâmpada não têm pra onde circular.
+[ 64.24- 67.32] Então você coloca um segundo fio fechando o caminho da corrente.
+[ 68.02- 70.46] Agora ela consegue circular e a lâmpada acende.
+[ 70.86- 72.36] Esse é o circuito fechado.
+[ 73.04- 76.38] E a usina fica invertendo o sentido desse campo elétrico bem rápido.
+[ 76.78- 80.00] Assim, os elétrons ficam indo e voltando, quase sem sair do lugar.
+[ 80.24- 81.70] Essa é a corrente alternada.
+[ 81.70- 84.58] É por isso que, se você colocar o dedo na tomada,
+[ 84.74- 88.32] são as partículas elétricas do seu próprio corpo que te fazem sentir o choque.
+[ 88.58- 90.36] A tomada só faz ela se mexerem.
+[ 91.08- 95.34] Mas o bairro cresce, e você precisa de fios cada vez mais grossos e caros.
+[ 95.74- 97.72] Então, em vez de dois fios grossos,
+[ 98.00- 99.80] você usa três fios mais finos,
+[ 99.96-102.26] com correntes que mudam de direção em momentos diferentes.
+[102.64-105.94] Ou seja, os fios ficam revezando quem puxa e quem empurra.
+[106.26-107.86] Esse é o sistema trifásico.
+[107.86-112.46] Só que pra transportar a mesma potência com menos corrente e menos desperdício,
+[112.66-115.34] você aumenta a tensão pra quase 14 mil volts.
+[115.78-119.10] E isso na tomada queima tudo e você vira um aparelho elétrico.
+[119.70-124.14] Então você põe no poste um tambor que baixa a voltagem pra 127 ou 220.
+[124.78-126.04] Esse é o transformador.
+[126.48-129.78] E dele saem os fios mais baixos, que levam a energia pras casas.
+[130.14-131.54] Essa é a baixa tensão.
+[132.00-133.60] Mas cada casa gasta diferente,
+[133.88-136.02] e a companhia não sabe quanto cobrar de cada uma.
+[136.02-140.44] Então, antes de entrar na sua casa, a energia passa por uma caixinha que conta tudo.
+[140.78-143.40] Esse é o medidor, o famoso relógio de luz.
+[143.90-145.60] Mais de noite, a rua vira um breu.
+[145.70-147.60] Então você põe uma lâmpada no poste,
+[147.64-149.96] com um olhinho que acende ela sozinho com a escurece.
+[150.24-151.82] Esse é o relé fotoelétrico,
+[152.12-153.56] um sensor que sente a luz do sol.
+[153.86-155.72] Com o sol, ele mantém a lâmpada apagada.
+[156.02-157.24] E sem sol, ele acende.
+[157.64-161.28] Coloque uma chave fuzível pra cortar a energia caso o transformador depane.
+[161.58-164.54] Um fio neutro na baixa tensão pra corrente ter por onde voltar.
+[164.54-167.66] Um aterramento pra mandar pro chão a eletricidade que escapar.
+[167.80-171.12] Um para-raios e um desjuntor pra proteger os circuitos da sua casa.
+[171.76-173.62] Parabéns! Você criou um poste!
+[173.82-175.64] E se você achou mais difícil que o telhado,
+[175.92-177.94] comenta choque e segue desmontando o mundo.

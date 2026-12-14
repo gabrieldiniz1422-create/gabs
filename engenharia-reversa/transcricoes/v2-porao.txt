@@ -1,0 +1,54 @@
+lang=pt
+[  0.00-  4.52] Se você abre um buraco embaixo da sua casa e bota paredes em um piso, você não tem um porão.
+[  4.90-  6.88] Você tem uma casa se mudando para o subsolo.
+[  7.46- 11.74] Isso porque a casa e a sua fundação estavam apoiadas justamente na terra que você tirou.
+[ 12.12- 16.68] Então, antes de cavar, você crava estacas embaixo das paredes até a terra firme,
+[ 16.76- 18.46] empurradas pelo peso da própria casa.
+[ 18.84- 20.34] Esse é o reforço da fundação.
+[ 20.88- 24.98] Mas, quando você cava, o chão da sala que estava apoiado na terra desfenca,
+[ 25.10- 25.98] e você vai junto.
+[ 25.98- 30.26] Então, você troca esse chão por um piso de concreto armado que não precisa de terra,
+[ 30.54- 32.06] fica apoiado só nas paredes.
+[ 32.30- 33.20] Essa é a lage.
+[ 33.70- 37.64] Mas, quando o buraco fica fundo, a parede de terra desmorona e enterra tudo.
+[ 38.26- 41.24] Então, você vai cavando e pondo tábuas e escoras ao mesmo tempo.
+[ 41.64- 45.58] A terra empurra dos dois lados, e a escora no meio faz um empurrão anular o outro.
+[ 45.98- 47.04] Esse é o escoramento.
+[ 47.52- 50.36] É por isso que Vala Funda de Obra tem aquelas escoras atravessadas.
+[ 51.02- 54.60] Mas, lá embaixo, a água do chão broca e o buraco vira piscina.
+[ 54.60- 60.02] Então, você crava canos finos em volta, ligados numa bomba que baixa a água enquanto você trabalha.
+[ 60.28- 62.50] Esse é o rebaixamento do lençol freático.
+[ 62.98- 67.94] Mas, quando você tira as escoras, a parede de bloco não aguenta o empurrão da terra e racha pra dentro.
+[ 68.28- 71.06] Então, você faz as paredes de concreto, com aço dentro,
+[ 71.34- 73.90] travadas em cima pela lage e embaixo pelo piso.
+[ 74.32- 75.82] Essa é a parede de contenção.
+[ 76.16- 80.30] Mas, quando você desliga a bomba, a água volta e entra por cada fresta.
+[ 80.94- 85.12] Então, você embrulha o porão inteiro, por fora, numa manta que a água não atravessa.
+[ 85.48- 86.88] Essa é a impermeabilização.
+[ 87.44- 91.46] Mas, a água presa lá fora, empurra o piso pra cima, até ele estufar e rachar.
+[ 92.10- 97.50] Então, você põe em volta um cano furado na brita, que leva a água pra um poço com uma bomba que liga sozinha.
+[ 97.82- 98.66] Esse é o dreno.
+[ 99.22-101.26] Mas, agora, acabou a luz e a bomba para.
+[101.62-103.12] E lá se vai o seu piso de novo.
+[103.60-108.76] Então, você faz o piso grosso e pesado preso lá no fundo, pesado demais pra água empurrar pra cima.
+[108.76-110.76] Essa é a lage de subpressão.
+[111.06-114.88] É por isso que piscina de fibra vazia em terreno encharcado pode sair do chão.
+[115.28-118.00] Mas o seu banheiro agora fica mais baixo que o cano da rua.
+[118.34-121.28] O esgoto não sobe e, quando a rede enche, ainda volta.
+[121.88-125.82] Então, você manda tudo pra uma caixa fechada com bomba, que empurra o esgoto pra cima.
+[126.14-127.64] Essa é a estação elevatória.
+[128.00-130.76] E põe no cano uma válvula que só deixa passar pra um lado.
+[131.04-132.62] Essa é a válvula de retenção.
+[133.08-137.36] Mas, se pega fogo perto da escada, você fica preso lá embaixo sem outra saída.
+[137.36-141.76] Então, você abre um poço no quintal, colado no porão, com janela e escadinha.
+[142.14-144.20] Uma segunda saída que ainda deixa entrar luz.
+[144.64-145.82] Esse é o poço inglês.
+[146.24-149.70] Mas, na tempestade, a enchurrada enche o poço e entra pela janela.
+[150.14-154.88] Então, você põe uma moreta alta em volta do poço e uma grelha no fundo, que leva a água pro dreno.
+[155.26-156.40] Essa é a canaleta.
+[156.82-160.12] É por isso que rampa de garagem no subsolo tem lombadinha e grelha.
+[160.48-166.52] Coloque um exaustor pra trocar o ar, isolamento pra parede não mofar e um detector de fumaça pra avisar em caso de incêndio.
+[166.52-168.34] Agora, o porão é todo seu.
+[169.02-170.78] Parabéns, você construiu um porão.
+[171.16-175.50] E se você vai querer jogar o nosso jogo, que será lançado em breve, comenta Zé Parafuso.
+[175.86-177.14] E segue o Desmontando o Mundo.

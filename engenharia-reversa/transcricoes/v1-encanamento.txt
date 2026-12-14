@@ -1,0 +1,52 @@
+lang=pt
+[  0.00-  4.20] Se você bota um tubinho no cano da sua rua e leva ele até o chuveiro da sua casa
+[  4.20-  8.06] e coloca um buraco com um ralo no piso, você não vai ter um banho.
+[  8.22-  9.80] Você vai ter criado um aquário.
+[ 10.32- 14.18] Isso porque em pouco tempo seu buraco fica cheio e a água não tem pra onde sair.
+[ 14.90- 19.58] Então você liga o buraco num cano que vai sempre descendo até o cano desgoto da sua rua,
+[ 19.84- 22.26] que faz a mesma coisa com a sua privada e a sua pia.
+[ 22.78- 24.44] Esse é o encanamento desgoto.
+[ 24.44- 29.64] Mas agora, pelo mesmo cano, o cheiro do esgoto e até bicho sobe e invade a sua casa.
+[ 29.84- 34.96] Então você faz o cano dar uma curva pra baixo e pra cima, que sempre fica com um pouco de água parada.
+[ 35.32- 37.82] Agora o cheiro bate nessa água e não passa.
+[ 38.04- 39.08] Esse é o sifão.
+[ 39.44- 43.84] É por isso que a privada sempre tem água no fundo, e o cano embaixo da pia faz aquela curva.
+[ 44.16- 48.00] Mas quando você dá descarga, a água que desce arrasta o ar de um canamento
+[ 48.00- 52.60] e acaba sugando a água do sifão junto com ela, que nem quando você puxa o ar por um canudo.
+[ 52.60- 55.50] E agora seu banheiro fica com cheiro de esgoto de novo.
+[ 55.66- 59.62] Então você liga no esgoto um cano que sobe até em cima do telhado, aberto.
+[ 59.92- 62.48] O ar entra por ele e o sifão continua cheio.
+[ 62.76- 64.04] Essa é a ventilação.
+[ 64.42- 66.70] É por isso que tem casa com um cano saindo do telhado.
+[ 67.08- 70.70] Mas um dia falta água na rua e você fica com a cabeça cheia de espuma.
+[ 70.96- 75.10] Então você põe lá no alto uma caixa com tampa, que enche quando tem água na rua.
+[ 75.28- 77.50] E a água desce pros canos com o próprio peso.
+[ 77.70- 79.06] Essa é a caixa d'água.
+[ 79.06- 83.24] É por isso que quando falta água na rua, a casa ainda aguenta um ou dois dias.
+[ 83.52- 87.40] Mas com a caixa cheia, a água da rua continua entrando sem parar.
+[ 87.76- 89.76] A água transborda e encharca o forro.
+[ 90.18- 92.40] E o forro decide tomar banho junto com você.
+[ 92.68- 95.10] Então você põe na entrada uma torneira com uma boia.
+[ 95.48- 98.30] A água sobe, a boia sobe junto e fecha a torneira.
+[ 98.66- 99.60] Essa é a boia.
+[ 99.98-104.10] E se ela falhar, um cano lá no alto joga a sobra pra fora, onde você vê.
+[104.38-107.16] Esse é o extravasor, que muita gente chama de ladrão.
+[107.16-110.92] É por isso que quando esse cano começa a pingar, é hora de trocar a boia.
+[111.26-115.70] Mais um dia você fura a parede, acerta o cano e não tem como parar a água.
+[116.14-120.36] Então você põe na saída da caixa e em cada banheiro uma torneira que fecha o cano.
+[120.70-121.84] Esse é o registro.
+[122.22-125.70] É por isso que pra trocar uma torneira, o encanador fecha o registro primeiro.
+[126.58-130.64] Mas agora a gordura é quente que você bota na pia, esfria e fica dura.
+[130.92-132.40] E agora sua pia fica entupida.
+[132.70-136.50] Então você faz a água da pia passar antes por uma caixa onde ela fica paradinha.
+[136.50-139.60] A gordura boia e fica presa, e a água sai por baixo.
+[139.94-141.42] Essa é a caixa de gordura.
+[142.06-148.22] Mas na chuva forte, a água do telhado desce toda pelo esgoto, o cano enche e o esgoto volta pelo ralo do banheiro.
+[148.66-153.32] Então você leva a chuva por calhas e canos separados, direto pra rua, sem passar pelo esgoto.
+[153.62-155.16] Essa é a rede pluvial.
+[155.42-159.68] É por isso que a água da chuva da sua casa sai por um cano na calçada, direto na sarjeta.
+[159.90-162.70] E agora você pode finalmente tomar o seu banho em paz.
+[163.14-165.26] Meu Deus, banho de capacete?
+[166.10-166.54] Parabéns!
+[166.74-168.46] Você fez o encanamento da sua casa!
+[168.90-172.84] E se você aprendeu alguma coisa com esse vídeo, comenta cano e segue o Desmontando o Mundo!
