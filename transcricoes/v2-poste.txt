@@ -1,0 +1,54 @@
+lang=pt
+[   0.0-   4.0]  Se você coloca colunas de concreto no chão e passa um fio de eletricidade por cima,
+[   4.2-   7.7]  você não tem iluminação em casa, você tem um show de luzes no bairro.
+[   9.7-  12.5]  Isso porque, se o fio encosta direto no concreto,
+[  13.0-  17.2]  a eletricidade passa pela coluna até o chão, e você vira um aparelho elétrico.
+[  18.0-  23.0]  Então você prende o fio numa peça de porcelana que não deixa a eletricidade passar pro poste.
+[  23.3-  24.3]  Esse é o isolador.
+[  24.8-  26.5]  Mas agora bate um vento forte,
+[  26.5-  29.6]  e a coluna, só apoiada no chão, vai direto pro seu pelhado.
+[  31.3-  33.8]  Então você deixa um pedaço do poste enterrado.
+[  34.2-  38.0]  Agora, quando tem ventania, a parte enterrada impede que a de cima caia.
+[  38.6-  39.7]  Esse é o poste.
+[  40.0-  43.2]  Agora você liga esse fio numa lâmpada, mas ela não acende.
+[  43.5-  46.1]  E é aqui que muita gente entende errado o que acontece.
+[  46.8-  50.1]  Acontece que a usina não manda partículas elétricas até a sua casa.
+[  50.4-  53.9]  Essas partículas, que se chamam elétrons, já estão dentro dos fios.
+[  53.9-  58.5]  O que a usina faz é criar um campo invisível que puxa ou empurra esses elétrons.
+[  58.8-  60.1]  Esse é o campo elétrico.
+[  60.7-  63.7]  Mas agora, os elétrons na sua lâmpada não têm pra onde circular.
+[  64.2-  67.3]  Então você coloca um segundo fio fechando o caminho da corrente.
+[  68.1-  70.5]  Agora ela consegue circular e a lâmpada acende.
+[  70.9-  72.4]  Esse é o circuito fechado.
+[  72.9-  76.4]  E a usina fica invertendo o sentido desse campo elétrico bem rápido.
+[  76.8-  80.0]  Assim, os elétrons ficam indo e voltando, quase sem sair do lugar.
+[  80.2-  81.7]  Essa é a corrente alternada.
+[  81.7-  84.6]  É por isso que, se você colocar o dedo na tomada,
+[  84.7-  88.3]  são as partículas elétricas do seu próprio corpo que te fazem sentir o choque.
+[  88.6-  90.4]  A tomada só faz ela se mexerem.
+[  91.1-  95.3]  Mas o bairro cresce, e você precisa de fios cada vez mais grossos e caros.
+[  95.7-  99.8]  Então, em vez de dois fios grossos, você usa três fios mais finos,
+[  99.9- 102.3]  com correntes que mudam de direção em momentos diferentes.
+[ 102.6- 106.0]  Ou seja, os fios ficam revezando quem puxa e quem empurra.
+[ 106.3- 107.9]  Esse é o sistema trifásico.
+[ 107.9- 112.5]  Só que pra transportar a mesma potência com menos corrente e menos desperdício,
+[ 112.7- 115.3]  você aumenta a tensão pra quase 14 mil volts.
+[ 115.8- 119.1]  E isso na tomada queima tudo e você vira um aparelho elétrico.
+[ 119.7- 124.2]  Então você põe no poste um tambor que baixa a voltagem pra 127 ou 220.
+[ 124.8- 126.0]  Esse é o transformador.
+[ 126.5- 129.8]  E dele saem os fios mais baixos, que levam a energia pras casas.
+[ 130.1- 131.6]  Essa é a baixa tensão.
+[ 132.0- 136.0]  Mas cada casa gasta diferente, e a companhia não sabe quanto cobrar de cada uma.
+[ 136.0- 140.4]  Então, antes de entrar na sua casa, a energia passa por uma caixinha que conta tudo.
+[ 140.8- 143.4]  Esse é o medidor, o famoso relógio de luz.
+[ 143.9- 145.6]  Mais de noite, a rua vira um breu.
+[ 145.7- 150.0]  Então você põe uma lâmpada no poste, com um olhinho que acende ela sozinho com a liscurece.
+[ 150.2- 153.6]  Esse é o relé fotoelétrico, um sensor que sente a luz do sol.
+[ 153.9- 155.7]  Com o sol, ele mantém a lâmpada apagada.
+[ 156.0- 157.2]  E sem sol, ele acende.
+[ 157.6- 161.3]  Coloque uma chave fusível pra cortar a energia caso o transformador depane.
+[ 161.6- 164.5]  Um fio neutro na baixa tensão pra corrente ter por onde voltar.
+[ 164.5- 167.6]  Um aterramento pra mandar pro chão a eletricidade que escapar.
+[ 167.8- 171.1]  Um para-raios e um desjuntor pra proteger os circuitos da sua casa.
+[ 171.8- 173.6]  Parabéns! Você criou um poste!
+[ 173.8- 177.9]  E se você achou mais difícil que o telhado, comenta choque e segue desmontando o mundo.
