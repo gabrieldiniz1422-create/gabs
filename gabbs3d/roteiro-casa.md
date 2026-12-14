@@ -70,4 +70,4 @@ Se você aprendeu alguma coisa, comenta "casa", e segue o gabbs3d.
 
 ---
 
-*Cerca de 560 palavras, entre 2:50 e 3:10 no ritmo das referências. Termos do vídeo: fundação, viga baldrame, impermeabilização, argamassa, estrutura de concreto armado, verga e contraverga, laje, tesoura, beiral e reboco.*
+*Cerca de 530 palavras, entre 2:50 e 3:10 no ritmo das referências. Termos do vídeo: fundação, viga baldrame, impermeabilização, argamassa, estrutura de concreto armado, verga e contraverga, laje, tesoura, beiral e reboco.*
