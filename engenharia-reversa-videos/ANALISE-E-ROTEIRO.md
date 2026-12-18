@@ -74,7 +74,7 @@ FINAL            resume o erro do começo + regra prática
 
 ## PARTE 3 — Vídeo 1: "Por que o banheiro não fede?"
 
-### Narração limpa (≈ 360 palavras ≈ 2:00 falando rápido)
+### Narração limpa (≈ 410 palavras ≈ 2:15 falando rápido, na faixa dos vídeos de referência)
 ```
 Se você liga o vaso sanitário direto no cano do esgoto, o seu banheiro já funciona.
 Mas no dia seguinte a casa inteira cheira a ovo podre.
