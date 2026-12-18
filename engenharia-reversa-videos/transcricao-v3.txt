@@ -1,0 +1,70 @@
+[   0.0] Se você deixa cair delicadamente uma viga de aço no seu pé
+[   3.1] e os médicos querem ver se você quebrou alguma coisa,
+[   5.7] você não sente alívio, você sente desespero,
+[   8.8] porque o único jeito de ver os seus ossos é abrindo o seu pé.
+[  14.4] Então você ilumina o pé com uma lâmpada bem forte para tentar ver os ossos,
+[  18.5] que nem se fazia com criança antigamente.
+[  20.5] Essa é a transiluminação,
+[  22.4] mas os tecidos do seu pé fazem a luz se espalhar
+[  24.8] e você quase nem vê luz alguma.
+[  27.2] E seu médico decide ver tudo com os próprios olhos.
+[  30.7] Então você pega um tubo de vidro sem ar dentro,
+[  33.5] com um fio de um lado e um bloco de tungstênio do outro.
+[  36.4] Aí você liga uma voltagem tão alta
+[  38.1] que as partículas elétricas do fio voam e bombardeiam o metal.
+[  41.9] Quando essas partículas batem no metal,
+[  43.7] elas soltam uma luz invisível que atravessa os seus tecidos,
+[  47.0] mas é barrada pelo seu osso.
+[  48.8] Esse é o raio X.
+[  50.4] E esse é o tubo de raio X.
+[  52.4] Agora, parte do raio X é barrada pelo seu osso
+[  55.2] e parte atravessa o seu pé.
+[  57.0] Mas o raio X é uma luz invisível
+[  58.7] e você não consegue enxergar nada.
+[  61.0] E seu médico decide ver tudo com os próprios olhos.
+[  63.7] Então você coloca embaixo do pé uma placa
+[  66.1] que escurece onde o raio X bate.
+[  68.1] Essa é a placa detectora.
+[  70.0] E onde o raio foi barrado pelo seu osso, ela não escurece.
+[  73.3] É por isso que os seus ossos aparecem em branco no raio X.
+[  76.2] Mas de repente a sua máquina quebra.
+[  78.4] Isso porque 99% da energia vira calor
+[  81.5] e o metal derrete.
+[  83.6] E seu médico decide ver tudo com os próprios olhos de novo.
+[  86.5] Então você troca o bloco por um disco
+[  88.6] e faz esse disco girar milhares de vezes por minuto.
+[  91.5] Agora, enquanto uma parte do disco esquenta,
+[  93.9] a outra consegue esfriar e ele não derrete mais.
+[  96.7] Esse é o ano do giratório.
+[  98.5] E é ele que faz aquele zumbido antes do raio X.
+[ 101.1] Mas agora o raio X sai voando para tudo que é lado pela sala.
+[ 104.5] Seu médico não gosta e decide ver tudo com os próprios olhos.
+[ 108.6] Então você fecha o tubo numa caixa de chumbo
+[ 111.2] com uma janelinha só para a saída do raio.
+[ 113.4] Mas a janelinha ainda deixa o raio X se espalhar pelo seu corpo.
+[ 117.6] Então você põe na saída laminas de chumbo
+[ 119.8] que cortam o raio para ele pegar só no pé.
+[ 122.2] E você coloca também uma lâmpada
+[ 123.8] que ilumina o mesmo lugar onde o raio X vai bater
+[ 126.1] para saber exatamente onde está mandando o raio.
+[ 128.8] Esse é o colimador.
+[ 130.4] Mas o seu pé doe tanto que você acaba tremendo
+[ 132.7] e a foto sai borrada.
+[ 134.5] E seu médico decide ver tudo com os próprios olhos.
+[ 137.9] Então você apoia o pé firme
+[ 139.6] e dispara o raio numa fração de segundo.
+[ 141.8] Mas mesmo com tudo isso,
+[ 143.7] alguns raios X ainda acertam o seu médico.
+[ 146.2] E depois de uns anos ele vira paciente também
+[ 148.5] porque raio X demais é cancerígena.
+[ 152.2] Então você coloca uma barreira de chumbo
+[ 154.3] para disparar o raio lá de trás
+[ 155.7] e contrata um técnico especializado
+[ 157.8] para fazer esse tipo de coisa.
+[ 159.3] Agora é só conseguir uma bota imobilizadora,
+[ 161.7] um par de muletas
+[ 162.6] e algum jeito de pagar a conta do hospital.
+[ 165.4] Parabéns! Você construiu uma máquina de raio X.
+[ 168.0] Se você já sabia, comente X.
+[ 170.7] Se não sabia, comente raios
+[ 172.2] e segue o desmontando o mundo.
