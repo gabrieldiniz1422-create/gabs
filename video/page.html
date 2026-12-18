@@ -8,6 +8,7 @@ canvas{position:absolute;inset:0;width:720px;height:1280px}
 #cap{position:absolute;left:0;right:0;top:880px;text-align:center;font:800 46px P;color:#fff;
  -webkit-text-stroke:2px #1d1815;paint-order:stroke fill;text-shadow:0 3px 0 #1d1815;letter-spacing:-0.5px}
 #cap.hl{color:#ffd23a;font-size:60px;-webkit-text-stroke:3px #1d1815;text-shadow:0 5px 0 #1d1815}
+.tag.no{background:#ff6b5b;color:#fff;text-decoration:line-through}
 .tag{position:absolute;font:800 34px P;color:#1d1815;background:#fff8ea;border:3px solid #1d1815;border-radius:16px;padding:4px 16px;transform:translate(-50%,-50%)}
 </style></head><body>
 <canvas id="c"></canvas><div id="cap"></div><div id="tags"></div>
@@ -23,7 +24,7 @@ window.renderAt = (t) => {
   const w = words.find(w => t >= w.s && t < w.e);
   cap.textContent = w ? w.w : ''; cap.className = w && w.hl ? 'hl' : '';
   tags.innerHTML = tagList.filter(g => t >= g.s && t < g.e)
-    .map(g => `<div class="tag" style="left:${g.x}px;top:${g.y}px">${g.text}</div>`).join('');
+    .map(g => `<div class="tag ${g.cls||''}" style="left:${g.x}px;top:${g.y}px">${g.text}</div>`).join('');
 };
 await document.fonts.load('800 40px P');
 window.ready = true;

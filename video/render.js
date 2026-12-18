@@ -19,6 +19,13 @@ const srv = http.createServer((q, r) => {
   await pg.goto(`http://localhost:${port}/page.html?s=${scene}`);
   await pg.waitForFunction('window.ready', null, { timeout: 60000 });
   if (data) await pg.evaluate(d => setData(d), JSON.parse(fs.readFileSync(data, 'utf8')));
+  if (dur.startsWith('@')) {
+    for (const t of dur.slice(1).split(',')) {
+      await pg.evaluate(t => renderAt(t), parseFloat(t));
+      await pg.screenshot({ path: `${out}_${t}.png` });
+    }
+    await b.close(); srv.close(); return console.log('stills ok');
+  }
   const args = ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-'];
   if (audio) args.push('-i', audio, '-af', 'loudnorm=I=-14:TP=-1.5', '-c:a', 'aac', '-b:a', '192k', '-shortest');
   args.push('-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', out);
