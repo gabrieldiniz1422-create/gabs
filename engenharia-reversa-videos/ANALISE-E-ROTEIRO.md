@@ -1,143 +1,213 @@
-# Engenharia reversa: 3 vídeos + kit WillianIA → o nosso vídeo
+# Engenharia reversa + o nosso vídeo (v2)
 
-Fontes analisadas (do começo ao fim): transcrição palavra a palavra (Whisper), quadros a cada 3 s, cortes e áudio.
+Método: transcrição palavra a palavra (Whisper), quadros a cada 3 s, detecção de cortes, análise de áudio, leitura do kit WillianIA e teste de render do kit nesta máquina (funcionou).
+
+---
+
+## PARTE 1 — O que os 3 vídeos fazem
 
 | | V1 Hamster | V2 Gatos | V3 Raio X |
 |---|---|---|---|
 | Duração | 2:10 | 2:42 | 2:55 |
 | Palavras | 395 | 484 | 581 |
-| Velocidade da fala | 182 palavras/min (~3/s) | 180 palavras/min | 201 palavras/min |
-| Visual | 2D cartoon, contorno preto | 2D cartoon, contorno preto | 3D low-poly (bonecos de madeira) |
-| Câmera | 1 cenário, câmera desliza (quase sem cortes) | idem | corte a cada **3,4 s** (51 cortes) |
-| Áudio | narração + música baixa contínua | idem | idem + efeitos (rebobinar, zumbido) |
+| Velocidade | ~3 palavras/s | ~3 palavras/s | ~3,3 palavras/s |
+| Visual | 2D cartoon, contorno preto | 2D cartoon, contorno preto | 3D low-poly |
+| Imagem | câmera sempre deslizando + corte a cada ~5–7 s | idem | corte seco a cada ~3,4 s |
+| "Esse é o ___" | a cada ~15–18 s (6 vezes) | a cada ~15–20 s (6 vezes) | a cada ~25 s (5 vezes) |
+| Piada repetida | — | — | "o médico decide ver com os próprios olhos" (6 vezes) |
+| Final | "E é por isso que…" (corta = loop) | idem | "Parabéns, você construiu…" + "comente X / comente raios" |
+| Áudio | voz + música baixa contínua | idem | idem + efeitos (rebobinar, zumbido) |
+
+### A fórmula (igual nos 3)
+```
+GANCHO (0–10 s)  "Se você [faz o óbvio], [parece resolvido]."
+                 "Mas [dá errado, de um jeito visual]."
+CAPÍTULO x5–8    "Mas..."            problema (mostrado na tela)
+                 1 fato com número   ("20 cm", "60.000 volts", "99%")
+                 [piada repetida]    a solução errada/absurda (só V3)
+                 "Então você..."     a solução certa
+                 "Esse é o ___."     nome da peça → legenda amarela
+VIRADA (~75%)    "E agora vem a parte que quase ninguém sabe."
+FINAL            resume o erro do começo + regra prática
+                 CTA de 1 palavra ou corte em loop
+```
+
+### O que faz prender
+1. **"Você" o tempo todo.** O espectador é quem constrói.
+2. **Conectores fixos** (`Mas` → `Então você` → `Esse é o`) viram ritmo. O cérebro já espera o próximo.
+3. **Cada solução cria o próximo problema.** Nunca tem "e também...", sempre "mas aí...".
+4. **Nome para cada solução** ("a mansão dele", "TV Gato", "ânodo giratório"). É o que a pessoa lembra e comenta.
+5. **Piada repetida** a cada ~25 s (V3): dá humor e reinicia a atenção.
+6. **Número em quase todo capítulo.** Detalhe específico vale mais que adjetivo.
+7. **Toda falha aparece na tela** (grade mordida, gato arrepiado, tubo derretendo, foto borrada).
+8. **Frases de 5 a 12 palavras.** Sem "oi pessoal", sem nome de canal, sem introdução.
+9. **Pausas curtas de efeito** antes da piada (V3: ~2 s de silêncio com efeito sonoro).
+10. **CTA binário** ("se sabia comente X, se não comente raios") = comentário de 1 palavra = muito comentário.
+
+### Legenda
+- 1 palavra por vez (às vezes 2), sincronizada.
+- Branca, contorno preto fino, fonte arredondada bold. V1/V2 em minúscula; V3 com a 1ª letra maiúscula.
+- ~68% da altura da tela, centralizada, nunca sobre o rosto.
+- Nome da peça em **amarelo** ("ninho de", "toca de papelão", "Transiluminação").
+- Texto extra na tela só para: número/medida, nome da peça, placa explicativa e CTA final.
+
+### Imagem
+- Muda a cada 2–4 s (corte ou câmera em movimento). Nunca parada.
+- O que é falado acontece na tela, na mesma hora.
+- Alterna plano geral → close → "visão por dentro" (V3: fundo azul quadriculado de diagrama).
+- Recursos: rebobinar (◀◀) quando "tenta de novo", escurecer/P&B no desastre, régua para medidas, ícones ✗/✓.
+- Um cenário só o vídeo todo (aquário, casa, sala de raio X).
 
 ---
 
-## 1. A FÓRMULA (é a mesma nos 3)
+## PARTE 2 — O nosso canal
 
-**"Você constrói a solução, um problema de cada vez."**
-
-```
-GANCHO (0–12 s)   "Se você [faz o óbvio]... [parece resolvido]."
-                  "Mas [dá errado de um jeito visual e engraçado]."
-LOOP x 5 a 8      PROBLEMA  → "Mas..." / "Só que..."
-                  POR QUÊ   → 1 fato curto ("cientistas viram que...", "99% vira calor")
-                  SOLUÇÃO   → "Então você..."
-                  NOME      → "Esse é o/a [NOME DA PEÇA]."   ← bordão, aparece escrito na tela
-VIRADA (~70–80%)  "E agora vem a parte que quase ninguém sabe." / problema novo inesperado
-FECHAMENTO        resume em 1 frase o erro do início + regra ("Nunca...")
-                  "E é por isso que..." (corte seco = loop/replay)  OU
-                  "Parabéns, você construiu X. Se já sabia comente A, se não comente B."
-```
-
-### Peças que fazem funcionar
-1. **Segunda pessoa sempre** ("você troca", "você põe"). O espectador é o construtor.
-2. **Conectores fixos** que viram ritmo: `Mas` → `Então você` → `Esse é o ___`. Aparecem 6–9 vezes por vídeo.
-3. **Bordão nomeado**: cada solução recebe nome fofo/curioso ("a mansão dele", "TV Gato", "toalha do saquinho", "ânodo giratório"). É o que a pessoa lembra e comenta.
-4. **Running gag** (V3): "E seu médico decide ver tudo com os próprios olhos" + médico com serra. Repete a cada capítulo → humor + retenção.
-5. **Um fato por capítulo**, específico e com número: "20 cm", "30 cm", "1 metro", "60.000 volts", "99%".
-6. **Problema visual**: toda falha é mostrada (hamster mordendo grade, gatos arrepiados, tubo derretendo, foto borrada).
-7. **Frases de 5–12 palavras.** Nada de introdução, nome de canal ou "oi pessoal".
-8. **Final em loop**: "E é por isso que..." corta no meio → o vídeo recomeça e a frase "casa" com o início.
-9. **CTA binário** (V3): "Se já sabia comente X, se não comente raios" → comentário de 1 palavra = muito comentário.
-
-## 2. LEGENDA
-- **1 a 2 palavras por vez**, sincronizadas com a fala.
-- Branca, sem caixa, contorno/sombra preto leve, fonte arredondada bold (tipo Poppins/Fredoka).
-- Posição: ~68% da altura (terço inferior), centralizada; nunca sobre o rosto.
-- Quando fala o **nome do bordão**, a legenda vira **amarela** e maior ("ninho de", "toca de papelão", "Transiluminação").
-- Texto de tela extra só para: número (`20 cm`, `2 DEDOS`, `60.000 VOLTS`), nome da peça (`ÂNODO GIRATÓRIO`), placa explicativa ("os cientistas", "na natureza") e CTA final.
-
-## 3. RITMO VISUAL
-- Imagem muda a cada **2–4 s** (corte ou movimento de câmera). Nunca imagem parada.
-- Cada frase falada = 1 ação na tela (o que é dito acontece).
-- Alterna: plano geral (situa) → close no detalhe → "raio-x"/corte por dentro (V3: tubo em fundo azul quadriculado).
-- Recursos: rebobinar (◀◀ + linhas) quando "tenta de novo", preto e branco/escuro no drama, cartão-ilustração para fato científico, seta/medida (régua de 20 cm).
-- Mesmo cenário o vídeo todo (V1 aquário, V2 casa, V3 sala de raio-X) → continuidade.
-
-## 4. TEMA
-Nicho dos vídeos: **"como fazer/construir certo"** explicado como jogo de montar. Sub-nichos: pets (V1, V2) e engenharia/medicina (V3). O kit WillianIA reproduz o estilo do V3 (3D low-poly, `AGENTE.md` + motor de render).
-
----
-
-# O NOSSO VÍDEO
-
-## Canal
 - **Nicho:** engenharia do dia a dia.
-- **Subnicho:** **"A casa por dentro"**: o que está escondido nas paredes, no chão e no telhado da sua casa, e por que cada peça existe.
-- **Nome sugerido:** *Por Dentro da Casa*
-- **Bordão do canal:** "E o pedreiro diz: deixa que eu resolvo." (o nosso running gag, original; o pedreiro sempre propõe a solução errada e barata antes)
-- **Por que esse subnicho:** todo mundo tem casa (público enorme), gera comentário ("na minha casa tem isso!"), rende 50+ vídeos (encanamento, fiação, caixa d'água, laje, telhado, ralo, disjuntor) e o kit já tem casas, tubos, tanque, água e personagens de obra.
+- **Subnicho:** **a casa por dentro**: o que está escondido nas paredes, no chão e no telhado.
+- **Nome:** *Por Dentro da Casa*
+- **Piada repetida (nossa):** "E o pedreiro diz: deixa que eu resolvo." O pedreiro sempre propõe a gambiarra antes da solução certa.
+- **Personagens fixos:** você (dono da casa, kit `homem`), o pedreiro (kit `construtor`), a engenheira (kit `engenheira`, só na virada).
+- **Por quê:** todo mundo tem casa (público grande), gera comentário ("na minha casa tem isso!"), rende dezenas de vídeos e o kit já tem casas, canos, tanques, água e operários.
+- **Próximos vídeos:** como a água sobe pra caixa d'água · por que o disjuntor desarma · por que a laje não cai · pra que serve o fio terra · por que o ralo volta água · por que a parede racha.
 
-## Vídeo 1: "Por que o banheiro não fede?" (~120 s, ~320 palavras)
+---
 
-**Personagens (kit):** `homem` = você (dono da casa) · `construtor` = o pedreiro do bordão · `engenheira` = aparece 1 vez na virada.
-**Cenário:** `interior` + corte da casa (`opacidade`) mostrando canos (`tubo`) e água (`fluxos: agua`, `ar`).
+## PARTE 3 — Vídeo 1: "Por que o banheiro não fede?"
 
-### Narração (`narracao.txt`)
+### Narração limpa (≈ 360 palavras ≈ 2:00 falando rápido)
 ```
 Se você liga o vaso sanitário direto no cano do esgoto, o seu banheiro já funciona.
 Mas no dia seguinte a casa inteira cheira a ovo podre.
-Esse cheiro é gás que sobe do esgoto da rua pelo cano, direto pro seu banheiro.
+É o gás do esgoto da rua, subindo pelo cano direto pro seu banheiro.
 E o pedreiro diz: deixa que eu resolvo.
-Ele tampa o cano com uma rolha. Agora não sobe gás. E também não desce nada.
+Ele tampa o cano com uma rolha. O gás não sobe. Mas também não desce mais nada.
 Então você faz uma curva no cano, em formato de U.
-A água que sobra fica parada no fundo da curva e vira uma tampa.
-O que você joga passa, mas o gás não atravessa a água.
-Esse é o sifão. Ele está embaixo do vaso, da pia e do ralo.
-Mas você viaja um mês, e quando volta o cheiro voltou.
-A água do sifão do ralo evaporou, e a tampa sumiu.
+A água que sobra fica parada no fundo da curva, e vira uma tampa.
+O que você joga passa direto. Mas o gás não atravessa a água.
+E bastam cinco centímetros de água pra segurar o esgoto da cidade inteira.
+Esse é o sifão.
+É por isso que sempre tem água no fundo do vaso. O sifão já vem dentro dele.
+Mas você viaja um mês, e quando volta, o cheiro voltou.
+A água do sifão do ralo evaporou. A tampa sumiu.
 E o pedreiro diz: deixa que eu resolvo. E enche o ralo de cimento.
-Então você só joga um copo de água no ralo de vez em quando. Pronto.
-Agora alguém dá descarga no andar de cima.
-Uma onda de água desce no cano e puxa o ar atrás dela, como uma seringa.
-E essa sucção chupa a água do seu sifão. Glub. O cheiro volta.
-E o pedreiro diz: deixa que eu resolvo. E aperta mais a rolha.
-Então você liga um cano extra que sobe até acima do telhado.
-Agora o ar entra por cima, e ninguém precisa roubar a água do seu sifão.
-Esse é o tubo de ventilação. É aquele cano que sai do telhado sem fazer nada.
+Então você só joga um copo de água no ralo de vez em quando. Pronto, tampa nova.
+Agora alguém dá descarga no banheiro de cima.
+A água desce no cano feito um pistão, e puxa o ar que está atrás dela.
+Essa sucção chupa a água do seu sifão. Glub. E o cheiro volta.
+E o pedreiro diz: deixa que eu resolvo. E proíbe o vizinho de dar descarga.
+Então você liga um cano extra, que sobe até pelo menos trinta centímetros acima do telhado.
+Agora, quando a água desce, o ar entra por cima, e ninguém rouba a água do seu sifão.
+Esse é o tubo de ventilação. Aquele cano no telhado que parece não fazer nada.
 E agora vem a parte que quase ninguém sabe.
 A pia da cozinha manda gordura quente pro cano.
-Ela esfria, endurece, e em alguns anos fecha o cano por dentro.
-Então, antes do esgoto, você coloca uma caixa onde a água fica parada.
-A gordura boia, fica presa lá em cima, e só a água limpa segue.
-Essa é a caixa de gordura. E alguém precisa limpar ela de tempos em tempos.
-Então, se o seu banheiro fede, o problema quase nunca é o vaso.
-É um sifão seco, ou um cano sem ventilação.
-Se você já sabia, comenta sifão. Se não sabia, comenta ovo.
+No cano frio, ela endurece, gruda na parede, e com os anos fecha tudo por dentro.
+E o pedreiro diz: deixa que eu resolvo. E troca por um cano mais grosso.
+Que entope um pouco mais devagar.
+Então, antes do esgoto, você coloca uma caixa onde a água descansa.
+A gordura boia e fica presa em cima. Só a água segue.
+Essa é a caixa de gordura. E alguém precisa limpar ela de vez em quando. Esse alguém é você.
+Então, se o seu banheiro fede, antes de chamar o pedreiro, joga um copo de água no ralo.
+Se você já sabia disso, comenta sifão. Se não sabia, comenta ovo.
 ```
-(≈ 330 palavras → 110–125 s com voz a ~2,7 palavras/s.)
 
-**Checagem de fatos:** sifão/fecho hídrico, evaporação do fecho em ralos sem uso, sifonagem por descarga, tubo de ventilação acima do telhado e caixa de gordura são exigências comuns de instalação predial de esgoto (no Brasil: NBR 8160). Conferir a norma vigente antes de postar e anotar as fontes em `ideia.md`.
+**O que mudou da v1:** números verificados na norma (5 cm, 30 cm); 4 piadas do pedreiro em vez de 3 (a 3ª da v1 não fazia sentido: a rolha já tinha saído); nova revelação "por isso sempre tem água no fundo do vaso"; tirei "o problema quase nunca é o vaso" (falso: vedação do vaso também causa cheiro); o final agora fecha a piada do pedreiro e dá uma dica útil.
 
-### Plano de cenas (3–4 s cada; o que se move)
-| # | Fala (resumo) | Tela |
+### Versão para gravar (marcações)
+`/` = pausa curta · `//` = pausa longa · **MAIÚSCULA** = ênfase
+```
+Se você liga o vaso sanitário DIRETO no cano do esgoto, / o seu banheiro já funciona. //
+Mas no dia seguinte / a casa inteira cheira a OVO PODRE. //
+É o gás do esgoto da rua, / subindo pelo cano / direto pro seu banheiro. //
+E o pedreiro diz: / DEIXA QUE EU RESOLVO. //
+Ele tampa o cano com uma ROLHA. / O gás não sobe. / Mas também não desce mais NADA. //
+Então você faz uma curva no cano, / em formato de U. /
+A água que sobra fica parada no fundo da curva, / e vira uma TAMPA. /
+O que você joga passa direto. / Mas o gás / não atravessa a água. /
+E bastam CINCO CENTÍMETROS de água / pra segurar o esgoto da cidade inteira. //
+Esse é o SIFÃO. //
+É por isso que sempre tem água no fundo do vaso. / O sifão já vem DENTRO dele. //
+Mas você viaja um mês, / e quando volta, / o cheiro VOLTOU. /
+A água do sifão do ralo EVAPOROU. / A tampa sumiu. //
+E o pedreiro diz: / DEIXA QUE EU RESOLVO. / E enche o ralo de CIMENTO. //
+Então você só joga um copo de água no ralo de vez em quando. / Pronto, / tampa nova. //
+Agora alguém dá descarga no banheiro de CIMA. /
+A água desce no cano feito um PISTÃO, / e puxa o ar que está atrás dela. /
+Essa sucção CHUPA a água do seu sifão. / GLUB. / E o cheiro volta. //
+E o pedreiro diz: / DEIXA QUE EU RESOLVO. / E PROÍBE o vizinho de dar descarga. //
+Então você liga um cano extra, / que sobe até pelo menos TRINTA CENTÍMETROS acima do telhado. /
+Agora, quando a água desce, / o ar entra por CIMA, / e ninguém rouba a água do seu sifão. /
+Esse é o TUBO DE VENTILAÇÃO. / Aquele cano no telhado / que parece não fazer nada. //
+E agora vem a parte / que QUASE NINGUÉM SABE. //
+A pia da cozinha manda GORDURA quente pro cano. /
+No cano frio, / ela endurece, / gruda na parede, / e com os anos / FECHA tudo por dentro. //
+E o pedreiro diz: / DEIXA QUE EU RESOLVO. / E troca por um cano mais GROSSO. /
+Que entope / um pouco mais devagar. //
+Então, antes do esgoto, / você coloca uma caixa onde a água DESCANSA. /
+A gordura BOIA e fica presa em cima. / Só a água segue. /
+Essa é a CAIXA DE GORDURA. / E alguém precisa limpar ela de vez em quando. / Esse alguém / é VOCÊ. //
+Então, se o seu banheiro fede, / antes de chamar o pedreiro, / joga um copo de água no ralo. //
+Se você já sabia disso, / comenta SIFÃO. / Se não sabia, / comenta OVO.
+```
+
+### Como gravar
+- **Celular**, gravador de voz, a um palmo da boca, levemente de lado (evita o "p" estourar).
+- **Lugar abafado**: dentro do guarda-roupa ou com cobertor por perto. Sem ventilador ou geladeira ligada.
+- **Energia de quem conta fofoca**, rápido, sorrindo. "Deixa que eu resolvo" sempre com a mesma voz (é a marca do canal).
+- **Errou? Pausa 2 s e repete a frase inteira.** Eu corto os erros depois. Não precisa recomeçar o arquivo.
+- 1 s de silêncio no começo e no fim. Formato: WAV, MP3 ou M4A.
+
+### Plano de cenas (o que se move em cada uma)
+| # | Fala | Tela |
 |---|---|---|
-| 1 | liga vaso direto | `homem` conecta `tubo` do vaso ao chão; título na tela: **POR QUE O BANHEIRO NÃO FEDE?** |
-| 2 | ovo podre | fumaça verde (`fluxos: fumaca`) sobe do vaso; `homem` `surprised`; `pretoebranco` + ícone `alerta` |
-| 3 | gás sobe da rua | corte da casa (`opacidade`), seta subindo pelo cano desde a rua |
-| 4–5 | pedreiro + rolha | `construtor` `hammer` na rolha; água acumula (`tanque` subindo nível); ícone `x` |
-| 6–8 | curva em U | `tubo` com pontos em U; água (`agua`) passa e para no fundo; gás bate e volta |
-| 9 | **SIFÃO** | destaque amarelo **SIFÃO**; câmera passa por vaso, pia e ralo |
-| 10–11 | viagem / evaporou | `homem` com mala sai (`walk`); nível de água no U desce (`anim escala`); `vapor` sobe |
-| 12 | cimento no ralo | `construtor` derrama `concreto` no ralo; ícone `x` |
-| 13 | copo de água | `homem` despeja `agua`; ícone `v` |
-| 14–16 | descarga de cima | `sobrado` em corte; onda de `agua` desce, `ar` puxado; água do U some ("glub") |
-| 17 | aperta a rolha | gag rápido do `construtor`, `shake_head` do `homem` |
-| 18–20 | **TUBO DE VENTILAÇÃO** | `tubo` sobe acima do telhado; `ar` entra por cima; U fica cheio; destaque amarelo |
-| 21 | virada | `engenheira` aparece `point`; destaque **QUASE NINGUÉM SABE** |
-| 22–23 | gordura | `fluxos` amarelos na pia; camada cresce no cano (`etapa`), fecha |
-| 24–26 | **CAIXA DE GORDURA** | `forma` caixa no quintal; gordura boia (amarelo em cima), água azul segue |
-| 27–28 | resumo | plano geral da casa em corte com os 3 itens acesos |
-| 29 | CTA | painel `pergunta`: **SABIA? COMENTE "SIFÃO" / "OVO"** |
+| 1 | liga vaso direto | `homem` liga o cano do vaso no chão. Título **POR QUE O BANHEIRO NÃO FEDE?** |
+| 2 | ovo podre | fumaça verde sobe do vaso, `homem` `surprised`, efeito `pretoebranco` + ícone alerta |
+| 3 | gás da rua | casa em corte (`opacidade`), fumaça subindo pelo `tubo` desde a rua, seta pra cima |
+| 4–5 | pedreiro + rolha | `construtor` `hammer` na rolha; água acumulando (`tanque` enchendo); ícone ✗; `tremor` |
+| 6–8 | curva em U | `tubo` em U; água passa e fica no fundo; fumaça bate e volta |
+| 9 | 5 cm | close no U, etiqueta **5 cm** |
+| 10–11 | **SIFÃO** / água no vaso | destaque **SIFÃO**; câmera mostra o vaso por dentro (`opacidade`) com o U embutido |
+| 12–13 | viagem / evaporou | `homem` sai com caixa (`carry`); nível do U desce; `vapor` sobe; ícone alerta |
+| 14 | cimento | `construtor` despeja `concreto` no ralo; ícone ✗ |
+| 15 | copo de água | `homem` despeja `agua`; ícone ✓; `transicao: flash` |
+| 16–18 | descarga de cima | `sobrado` em corte; `agua` desce, `ar` puxado; U esvazia ("glub"); `tremor` |
+| 19 | proíbe vizinho | `construtor` `shake_head` apontando pra cima; ícone ✗ |
+| 20–22 | **TUBO DE VENTILAÇÃO** | `tubo` sobe acima do telhado, etiqueta **30 cm**; `ar` entra por cima; U continua cheio |
+| 23 | virada | `engenheira` `point`, destaque **QUASE NINGUÉM SABE** |
+| 24–25 | gordura | `fluxos` amarelos na pia; anel de gordura cresce no cano (`forma` com `anim escala`) até fechar |
+| 26–27 | cano grosso | `construtor` troca o cano; anel cresce de novo, mais devagar; ícone ✗ |
+| 28–30 | **CAIXA DE GORDURA** | `tanque` no quintal: camada amarela boiando, água azul seguindo pro esgoto; `homem` limpando |
+| 31 | dica final | `homem` joga água no ralo, `cheer` |
+| 32 | CTA | painel `pergunta`: **SABIA? COMENTA "SIFÃO" · NÃO SABIA? "OVO"** |
 
 ### Postagem
 - **Título:** Por que o banheiro não fede? 🚽
-- **Capa:** `homem` tampando o nariz + vaso com fumaça verde · texto "POR QUE NÃO FEDE?"
+- **Capa:** `homem` tampando o nariz + fumaça verde saindo do vaso. Texto: **POR QUE NÃO FEDE?**
+- **Legenda do post:** "5 centímetros de água separam você do esgoto da cidade inteira. 🚽 #shorts #casa #obra #reforma #curiosidades"
 - **Comentário fixado:** "Já sabia? Comenta SIFÃO. Não sabia? Comenta OVO 👇"
-- **Próximos vídeos do subnicho:** caixa d'água e boia · disjuntor que desarma · por que a laje não cai · ralo que volta água · fio terra.
 
-## Como gerar com o kit
-1. Descompactar o kit, `npm install`, escolher voz (Kokoro grátis ou ElevenLabs).
-2. Pedir ao agente: *"Leia AGENTE.md e crie um vídeo de 120s com a narração de ANALISE-E-ROTEIRO.md. Voz local. Modo automático."*
-3. Ajustes para ficar no nível dos vídeos analisados: legenda amarela nos bordões, música baixa por baixo (sem direitos autorais), efeito de rebobinar a cada "o pedreiro diz", corte a cada 3–4 s.
+### Fontes (ABNT NBR 8160:1999, esgoto sanitário)
+- 3.14 e 3.22: desconector com fecho hídrico veda a passagem dos gases.
+- 4.2.2.1: todos os aparelhos sanitários devem ser protegidos por desconectores.
+- 4.2.2.7: o fecho hídrico é ameaçado por evaporação, sucção e sobrepressão.
+- 5.1.1.1 a): fecho hídrico com altura mínima de 0,05 m (5 cm).
+- 4.3.6 b): ventilação no mínimo 0,30 m acima do telhado (2,00 m se a laje for usada).
+- Figuras 6 e 7: "bacia auto-sifonada" (o vaso já tem sifão embutido).
+- 4.2.6.1: caixa de gordura é **recomendada** (obrigatória só se a prefeitura/concessionária exigir).
+- Cheiro de ovo podre = gás sulfídrico, comum no esgoto.
+
+---
+
+## PARTE 4 — Produção (honesto)
+
+**Testado aqui:** o kit instala e renderiza nesta máquina.
+
+**O que o kit faz sozinho:** cenas 3D low-poly, câmera, personagens, fluxos (água, fumaça, ar), legenda 1 palavra por vez, títulos, ícones, etiquetas, P&B, zoom, tremor, transição flash, capa.
+
+**Limites do kit:**
+- O visual é **mais simples que o do vídeo do raio X** (bonecos e cenários mais básicos, ver o exemplo do asfalto). A força vai estar no roteiro e no ritmo.
+- **Não tem música:** eu misturo uma trilha sem direitos autorais na edição final (ffmpeg).
+- **Não tem rebobinar:** posso fazer na edição final ou trocar por `tremor` + P&B.
+- **Legenda amarela só nas palavras-chave:** o kit destaca a palavra falada, mas não palavras específicas; ajusto o motor se quiser esse detalhe.
+- Não tem vaso/pia prontos: monto com `forma` e `tubo`.
+
+**Fluxo:** você grava → eu corto os erros → Whisper marca cada palavra → monto as 32 cenas → confiro quadro a quadro → renderizo → mixo música → entrego vídeo, capa e texto do post.
