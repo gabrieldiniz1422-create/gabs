@@ -1,0 +1,2102 @@
+[
+ {
+  "palavra": "Se",
+  "inicio": 0.0,
+  "fim": 0.1
+ },
+ {
+  "palavra": "você",
+  "inicio": 0.1,
+  "fim": 0.32
+ },
+ {
+  "palavra": "liga",
+  "inicio": 0.32,
+  "fim": 0.52
+ },
+ {
+  "palavra": "o",
+  "inicio": 0.52,
+  "fim": 0.62
+ },
+ {
+  "palavra": "vaso",
+  "inicio": 0.62,
+  "fim": 0.8
+ },
+ {
+  "palavra": "sanitário",
+  "inicio": 0.8,
+  "fim": 1.22
+ },
+ {
+  "palavra": "direto",
+  "inicio": 1.22,
+  "fim": 1.6
+ },
+ {
+  "palavra": "no",
+  "inicio": 1.6,
+  "fim": 1.72
+ },
+ {
+  "palavra": "cano",
+  "inicio": 1.72,
+  "fim": 1.94
+ },
+ {
+  "palavra": "do",
+  "inicio": 1.94,
+  "fim": 2.06
+ },
+ {
+  "palavra": "esgoto",
+  "inicio": 2.06,
+  "fim": 2.36
+ },
+ {
+  "palavra": "o",
+  "inicio": 2.58,
+  "fim": 2.7
+ },
+ {
+  "palavra": "seu",
+  "inicio": 2.7,
+  "fim": 2.76
+ },
+ {
+  "palavra": "banheiro",
+  "inicio": 2.76,
+  "fim": 3.04
+ },
+ {
+  "palavra": "já",
+  "inicio": 3.04,
+  "fim": 3.2
+ },
+ {
+  "palavra": "funciona",
+  "inicio": 3.2,
+  "fim": 3.64
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 3.64,
+  "fim": 4.24
+ },
+ {
+  "palavra": "no",
+  "inicio": 4.24,
+  "fim": 4.34
+ },
+ {
+  "palavra": "dia",
+  "inicio": 4.34,
+  "fim": 4.54
+ },
+ {
+  "palavra": "seguinte",
+  "inicio": 4.54,
+  "fim": 4.94
+ },
+ {
+  "palavra": "a",
+  "inicio": 5.18,
+  "fim": 5.32
+ },
+ {
+  "palavra": "casa",
+  "inicio": 5.32,
+  "fim": 5.5
+ },
+ {
+  "palavra": "inteira",
+  "inicio": 5.5,
+  "fim": 6.44
+ },
+ {
+  "palavra": "cheira",
+  "inicio": 6.44,
+  "fim": 6.82
+ },
+ {
+  "palavra": "a",
+  "inicio": 6.82,
+  "fim": 6.98
+ },
+ {
+  "palavra": "ovo",
+  "inicio": 6.98,
+  "fim": 7.18
+ },
+ {
+  "palavra": "podre",
+  "inicio": 7.18,
+  "fim": 7.68
+ },
+ {
+  "palavra": "É",
+  "inicio": 7.68,
+  "fim": 8.22
+ },
+ {
+  "palavra": "o",
+  "inicio": 8.22,
+  "fim": 8.36
+ },
+ {
+  "palavra": "gás",
+  "inicio": 8.36,
+  "fim": 8.52
+ },
+ {
+  "palavra": "do",
+  "inicio": 8.52,
+  "fim": 8.66
+ },
+ {
+  "palavra": "esgoto",
+  "inicio": 8.66,
+  "fim": 8.88
+ },
+ {
+  "palavra": "da",
+  "inicio": 8.88,
+  "fim": 9.06
+ },
+ {
+  "palavra": "rua",
+  "inicio": 9.06,
+  "fim": 9.28
+ },
+ {
+  "palavra": "subindo",
+  "inicio": 9.48,
+  "fim": 9.96
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 9.96,
+  "fim": 10.12
+ },
+ {
+  "palavra": "cano",
+  "inicio": 10.12,
+  "fim": 10.4
+ },
+ {
+  "palavra": "direto",
+  "inicio": 10.4,
+  "fim": 10.8
+ },
+ {
+  "palavra": "pro",
+  "inicio": 10.8,
+  "fim": 10.98
+ },
+ {
+  "palavra": "seu",
+  "inicio": 10.98,
+  "fim": 11.03
+ },
+ {
+  "palavra": "banheiro",
+  "inicio": 11.02,
+  "fim": 11.4
+ },
+ {
+  "palavra": "E",
+  "inicio": 11.4,
+  "fim": 11.92
+ },
+ {
+  "palavra": "o",
+  "inicio": 11.92,
+  "fim": 12.0
+ },
+ {
+  "palavra": "pedreiro",
+  "inicio": 12.0,
+  "fim": 12.36
+ },
+ {
+  "palavra": "diz",
+  "inicio": 12.36,
+  "fim": 12.6
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 12.88,
+  "fim": 13.22
+ },
+ {
+  "palavra": "que",
+  "inicio": 13.22,
+  "fim": 13.38
+ },
+ {
+  "palavra": "eu",
+  "inicio": 13.38,
+  "fim": 13.44
+ },
+ {
+  "palavra": "resolvo",
+  "inicio": 13.44,
+  "fim": 13.9
+ },
+ {
+  "palavra": "Ele",
+  "inicio": 14.04,
+  "fim": 14.84
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 14.84,
+  "fim": 15.24
+ },
+ {
+  "palavra": "o",
+  "inicio": 15.24,
+  "fim": 15.3
+ },
+ {
+  "palavra": "cano",
+  "inicio": 15.3,
+  "fim": 15.48
+ },
+ {
+  "palavra": "com",
+  "inicio": 15.48,
+  "fim": 15.6
+ },
+ {
+  "palavra": "uma",
+  "inicio": 15.6,
+  "fim": 15.78
+ },
+ {
+  "palavra": "rolha",
+  "inicio": 15.78,
+  "fim": 16.08
+ },
+ {
+  "palavra": "O",
+  "inicio": 16.08,
+  "fim": 16.64
+ },
+ {
+  "palavra": "gás",
+  "inicio": 16.64,
+  "fim": 16.78
+ },
+ {
+  "palavra": "não",
+  "inicio": 16.78,
+  "fim": 16.9
+ },
+ {
+  "palavra": "sobe",
+  "inicio": 16.9,
+  "fim": 17.26
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 17.52,
+  "fim": 18.12
+ },
+ {
+  "palavra": "também",
+  "inicio": 18.12,
+  "fim": 18.44
+ },
+ {
+  "palavra": "não",
+  "inicio": 18.44,
+  "fim": 18.58
+ },
+ {
+  "palavra": "desce",
+  "inicio": 18.58,
+  "fim": 18.8
+ },
+ {
+  "palavra": "mais",
+  "inicio": 18.8,
+  "fim": 18.94
+ },
+ {
+  "palavra": "nada",
+  "inicio": 18.94,
+  "fim": 19.32
+ },
+ {
+  "palavra": "Então",
+  "inicio": 19.9,
+  "fim": 20.12
+ },
+ {
+  "palavra": "você",
+  "inicio": 20.12,
+  "fim": 20.34
+ },
+ {
+  "palavra": "faz",
+  "inicio": 20.34,
+  "fim": 20.5
+ },
+ {
+  "palavra": "uma",
+  "inicio": 20.5,
+  "fim": 20.64
+ },
+ {
+  "palavra": "curva",
+  "inicio": 20.64,
+  "fim": 21.12
+ },
+ {
+  "palavra": "no",
+  "inicio": 21.12,
+  "fim": 21.24
+ },
+ {
+  "palavra": "cano",
+  "inicio": 21.24,
+  "fim": 21.56
+ },
+ {
+  "palavra": "em",
+  "inicio": 21.62,
+  "fim": 21.72
+ },
+ {
+  "palavra": "formato",
+  "inicio": 21.72,
+  "fim": 22.02
+ },
+ {
+  "palavra": "de",
+  "inicio": 22.02,
+  "fim": 22.24
+ },
+ {
+  "palavra": "U",
+  "inicio": 22.24,
+  "fim": 22.42
+ },
+ {
+  "palavra": "A",
+  "inicio": 22.9,
+  "fim": 23.12
+ },
+ {
+  "palavra": "água",
+  "inicio": 23.12,
+  "fim": 23.34
+ },
+ {
+  "palavra": "que",
+  "inicio": 23.34,
+  "fim": 23.48
+ },
+ {
+  "palavra": "sobra",
+  "inicio": 23.48,
+  "fim": 23.8
+ },
+ {
+  "palavra": "fica",
+  "inicio": 23.8,
+  "fim": 23.98
+ },
+ {
+  "palavra": "parada",
+  "inicio": 23.98,
+  "fim": 24.34
+ },
+ {
+  "palavra": "no",
+  "inicio": 24.34,
+  "fim": 24.48
+ },
+ {
+  "palavra": "fundo",
+  "inicio": 24.48,
+  "fim": 24.76
+ },
+ {
+  "palavra": "da",
+  "inicio": 24.76,
+  "fim": 24.92
+ },
+ {
+  "palavra": "curva",
+  "inicio": 24.92,
+  "fim": 25.28
+ },
+ {
+  "palavra": "e",
+  "inicio": 25.28,
+  "fim": 25.54
+ },
+ {
+  "palavra": "vira",
+  "inicio": 25.54,
+  "fim": 25.72
+ },
+ {
+  "palavra": "uma",
+  "inicio": 25.72,
+  "fim": 25.84
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 25.84,
+  "fim": 26.5
+ },
+ {
+  "palavra": "O",
+  "inicio": 26.5,
+  "fim": 26.7
+ },
+ {
+  "palavra": "que",
+  "inicio": 26.7,
+  "fim": 26.75
+ },
+ {
+  "palavra": "você",
+  "inicio": 26.7,
+  "fim": 26.9
+ },
+ {
+  "palavra": "joga",
+  "inicio": 26.9,
+  "fim": 27.24
+ },
+ {
+  "palavra": "passa",
+  "inicio": 27.24,
+  "fim": 27.44
+ },
+ {
+  "palavra": "direto",
+  "inicio": 27.44,
+  "fim": 27.98
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 28.16,
+  "fim": 28.42
+ },
+ {
+  "palavra": "o",
+  "inicio": 28.42,
+  "fim": 28.54
+ },
+ {
+  "palavra": "gás",
+  "inicio": 28.54,
+  "fim": 28.76
+ },
+ {
+  "palavra": "não",
+  "inicio": 28.76,
+  "fim": 29.2
+ },
+ {
+  "palavra": "atravessa",
+  "inicio": 29.2,
+  "fim": 29.76
+ },
+ {
+  "palavra": "a",
+  "inicio": 29.76,
+  "fim": 29.94
+ },
+ {
+  "palavra": "água",
+  "inicio": 29.94,
+  "fim": 30.14
+ },
+ {
+  "palavra": "E",
+  "inicio": 30.14,
+  "fim": 30.64
+ },
+ {
+  "palavra": "bastam",
+  "inicio": 30.64,
+  "fim": 30.9
+ },
+ {
+  "palavra": "cinco",
+  "inicio": 30.9,
+  "fim": 31.32
+ },
+ {
+  "palavra": "centímetros",
+  "inicio": 31.32,
+  "fim": 31.8
+ },
+ {
+  "palavra": "de",
+  "inicio": 31.8,
+  "fim": 32.04
+ },
+ {
+  "palavra": "água",
+  "inicio": 32.04,
+  "fim": 32.2
+ },
+ {
+  "palavra": "pra",
+  "inicio": 32.2,
+  "fim": 32.36
+ },
+ {
+  "palavra": "segurar",
+  "inicio": 32.36,
+  "fim": 32.78
+ },
+ {
+  "palavra": "o",
+  "inicio": 32.78,
+  "fim": 32.88
+ },
+ {
+  "palavra": "esgoto",
+  "inicio": 32.88,
+  "fim": 33.1
+ },
+ {
+  "palavra": "da",
+  "inicio": 33.1,
+  "fim": 33.28
+ },
+ {
+  "palavra": "cidade",
+  "inicio": 33.28,
+  "fim": 33.48
+ },
+ {
+  "palavra": "inteira",
+  "inicio": 33.48,
+  "fim": 34.14
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 34.14,
+  "fim": 34.9
+ },
+ {
+  "palavra": "é",
+  "inicio": 34.9,
+  "fim": 35.18
+ },
+ {
+  "palavra": "o",
+  "inicio": 35.18,
+  "fim": 35.28
+ },
+ {
+  "palavra": "sifão",
+  "inicio": 35.28,
+  "fim": 35.78
+ },
+ {
+  "palavra": "É",
+  "inicio": 36.22,
+  "fim": 36.4
+ },
+ {
+  "palavra": "por",
+  "inicio": 36.4,
+  "fim": 36.54
+ },
+ {
+  "palavra": "isso",
+  "inicio": 36.54,
+  "fim": 36.7
+ },
+ {
+  "palavra": "que",
+  "inicio": 36.7,
+  "fim": 36.82
+ },
+ {
+  "palavra": "sempre",
+  "inicio": 36.82,
+  "fim": 37.0
+ },
+ {
+  "palavra": "tem",
+  "inicio": 37.0,
+  "fim": 37.2
+ },
+ {
+  "palavra": "água",
+  "inicio": 37.2,
+  "fim": 37.4
+ },
+ {
+  "palavra": "no",
+  "inicio": 37.4,
+  "fim": 37.54
+ },
+ {
+  "palavra": "fundo",
+  "inicio": 37.54,
+  "fim": 37.66
+ },
+ {
+  "palavra": "do",
+  "inicio": 37.66,
+  "fim": 37.84
+ },
+ {
+  "palavra": "vaso",
+  "inicio": 37.84,
+  "fim": 38.14
+ },
+ {
+  "palavra": "O",
+  "inicio": 38.14,
+  "fim": 38.58
+ },
+ {
+  "palavra": "sifão",
+  "inicio": 38.58,
+  "fim": 38.82
+ },
+ {
+  "palavra": "já",
+  "inicio": 38.82,
+  "fim": 38.96
+ },
+ {
+  "palavra": "vem",
+  "inicio": 38.96,
+  "fim": 39.16
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 39.16,
+  "fim": 39.44
+ },
+ {
+  "palavra": "dele",
+  "inicio": 39.44,
+  "fim": 39.76
+ },
+ {
+  "palavra": "Mas",
+  "inicio": 39.84,
+  "fim": 40.62
+ },
+ {
+  "palavra": "você",
+  "inicio": 40.62,
+  "fim": 40.86
+ },
+ {
+  "palavra": "viaja",
+  "inicio": 40.86,
+  "fim": 41.16
+ },
+ {
+  "palavra": "um",
+  "inicio": 41.16,
+  "fim": 41.28
+ },
+ {
+  "palavra": "mês",
+  "inicio": 41.28,
+  "fim": 41.48
+ },
+ {
+  "palavra": "e",
+  "inicio": 41.48,
+  "fim": 41.66
+ },
+ {
+  "palavra": "quando",
+  "inicio": 41.66,
+  "fim": 41.82
+ },
+ {
+  "palavra": "volta",
+  "inicio": 41.82,
+  "fim": 42.2
+ },
+ {
+  "palavra": "o",
+  "inicio": 42.46,
+  "fim": 42.56
+ },
+ {
+  "palavra": "cheiro",
+  "inicio": 42.56,
+  "fim": 42.92
+ },
+ {
+  "palavra": "voltou",
+  "inicio": 42.92,
+  "fim": 43.54
+ },
+ {
+  "palavra": "A",
+  "inicio": 43.54,
+  "fim": 44.2
+ },
+ {
+  "palavra": "água",
+  "inicio": 44.2,
+  "fim": 44.4
+ },
+ {
+  "palavra": "do",
+  "inicio": 44.4,
+  "fim": 44.54
+ },
+ {
+  "palavra": "sifão",
+  "inicio": 44.54,
+  "fim": 44.78
+ },
+ {
+  "palavra": "do",
+  "inicio": 44.78,
+  "fim": 44.9
+ },
+ {
+  "palavra": "ralo",
+  "inicio": 44.9,
+  "fim": 45.1
+ },
+ {
+  "palavra": "evaporou",
+  "inicio": 45.1,
+  "fim": 45.76
+ },
+ {
+  "palavra": "A",
+  "inicio": 46.1,
+  "fim": 46.28
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 46.28,
+  "fim": 46.52
+ },
+ {
+  "palavra": "sumiu",
+  "inicio": 46.52,
+  "fim": 47.0
+ },
+ {
+  "palavra": "E",
+  "inicio": 47.0,
+  "fim": 47.64
+ },
+ {
+  "palavra": "o",
+  "inicio": 47.64,
+  "fim": 47.72
+ },
+ {
+  "palavra": "pedreiro",
+  "inicio": 47.72,
+  "fim": 48.08
+ },
+ {
+  "palavra": "disse",
+  "inicio": 48.08,
+  "fim": 48.36
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 48.68,
+  "fim": 48.9
+ },
+ {
+  "palavra": "que",
+  "inicio": 48.9,
+  "fim": 49.06
+ },
+ {
+  "palavra": "eu",
+  "inicio": 49.06,
+  "fim": 49.12
+ },
+ {
+  "palavra": "resolvo",
+  "inicio": 49.12,
+  "fim": 49.62
+ },
+ {
+  "palavra": "E",
+  "inicio": 49.62,
+  "fim": 50.2
+ },
+ {
+  "palavra": "enche",
+  "inicio": 50.2,
+  "fim": 50.46
+ },
+ {
+  "palavra": "o",
+  "inicio": 50.46,
+  "fim": 50.54
+ },
+ {
+  "palavra": "ralo",
+  "inicio": 50.54,
+  "fim": 50.74
+ },
+ {
+  "palavra": "de",
+  "inicio": 50.74,
+  "fim": 50.9
+ },
+ {
+  "palavra": "cimento",
+  "inicio": 50.9,
+  "fim": 51.3
+ },
+ {
+  "palavra": "Então",
+  "inicio": 51.82,
+  "fim": 52.26
+ },
+ {
+  "palavra": "você",
+  "inicio": 52.26,
+  "fim": 52.56
+ },
+ {
+  "palavra": "só",
+  "inicio": 52.56,
+  "fim": 52.74
+ },
+ {
+  "palavra": "joga",
+  "inicio": 52.74,
+  "fim": 53.02
+ },
+ {
+  "palavra": "um",
+  "inicio": 53.02,
+  "fim": 53.1
+ },
+ {
+  "palavra": "copo",
+  "inicio": 53.1,
+  "fim": 53.36
+ },
+ {
+  "palavra": "de",
+  "inicio": 53.36,
+  "fim": 53.44
+ },
+ {
+  "palavra": "água",
+  "inicio": 53.44,
+  "fim": 53.58
+ },
+ {
+  "palavra": "no",
+  "inicio": 53.58,
+  "fim": 53.7
+ },
+ {
+  "palavra": "ralo",
+  "inicio": 53.7,
+  "fim": 53.94
+ },
+ {
+  "palavra": "de",
+  "inicio": 53.94,
+  "fim": 54.06
+ },
+ {
+  "palavra": "vez",
+  "inicio": 54.06,
+  "fim": 54.2
+ },
+ {
+  "palavra": "em",
+  "inicio": 54.2,
+  "fim": 54.28
+ },
+ {
+  "palavra": "quando",
+  "inicio": 54.28,
+  "fim": 54.7
+ },
+ {
+  "palavra": "Pronto",
+  "inicio": 54.7,
+  "fim": 55.26
+ },
+ {
+  "palavra": "tampa",
+  "inicio": 55.56,
+  "fim": 55.86
+ },
+ {
+  "palavra": "nova",
+  "inicio": 55.86,
+  "fim": 56.08
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 56.64,
+  "fim": 57.12
+ },
+ {
+  "palavra": "alguém",
+  "inicio": 57.12,
+  "fim": 57.4
+ },
+ {
+  "palavra": "dá",
+  "inicio": 57.4,
+  "fim": 57.56
+ },
+ {
+  "palavra": "descarga",
+  "inicio": 57.56,
+  "fim": 57.94
+ },
+ {
+  "palavra": "no",
+  "inicio": 57.94,
+  "fim": 58.04
+ },
+ {
+  "palavra": "banheiro",
+  "inicio": 58.04,
+  "fim": 58.34
+ },
+ {
+  "palavra": "de",
+  "inicio": 58.34,
+  "fim": 58.48
+ },
+ {
+  "palavra": "cima",
+  "inicio": 58.48,
+  "fim": 58.76
+ },
+ {
+  "palavra": "A",
+  "inicio": 58.76,
+  "fim": 59.34
+ },
+ {
+  "palavra": "água",
+  "inicio": 59.34,
+  "fim": 59.52
+ },
+ {
+  "palavra": "desce",
+  "inicio": 59.52,
+  "fim": 59.76
+ },
+ {
+  "palavra": "no",
+  "inicio": 59.76,
+  "fim": 59.88
+ },
+ {
+  "palavra": "cano",
+  "inicio": 59.88,
+  "fim": 60.12
+ },
+ {
+  "palavra": "feito",
+  "inicio": 60.12,
+  "fim": 60.26
+ },
+ {
+  "palavra": "com",
+  "inicio": 60.26,
+  "fim": 60.48
+ },
+ {
+  "palavra": "um",
+  "inicio": 60.48,
+  "fim": 60.56
+ },
+ {
+  "palavra": "pistão",
+  "inicio": 60.56,
+  "fim": 60.98
+ },
+ {
+  "palavra": "e",
+  "inicio": 60.98,
+  "fim": 61.28
+ },
+ {
+  "palavra": "puxa",
+  "inicio": 61.28,
+  "fim": 61.68
+ },
+ {
+  "palavra": "o",
+  "inicio": 61.68,
+  "fim": 61.8
+ },
+ {
+  "palavra": "ar",
+  "inicio": 61.8,
+  "fim": 61.9
+ },
+ {
+  "palavra": "que",
+  "inicio": 61.9,
+  "fim": 62.0
+ },
+ {
+  "palavra": "está",
+  "inicio": 62.0,
+  "fim": 62.08
+ },
+ {
+  "palavra": "atrás",
+  "inicio": 62.08,
+  "fim": 62.4
+ },
+ {
+  "palavra": "dela",
+  "inicio": 62.4,
+  "fim": 62.66
+ },
+ {
+  "palavra": "Essa",
+  "inicio": 62.66,
+  "fim": 63.4
+ },
+ {
+  "palavra": "sucção",
+  "inicio": 63.4,
+  "fim": 63.74
+ },
+ {
+  "palavra": "chupa",
+  "inicio": 63.74,
+  "fim": 64.02
+ },
+ {
+  "palavra": "a",
+  "inicio": 64.02,
+  "fim": 64.2
+ },
+ {
+  "palavra": "água",
+  "inicio": 64.2,
+  "fim": 64.28
+ },
+ {
+  "palavra": "do",
+  "inicio": 64.28,
+  "fim": 64.4
+ },
+ {
+  "palavra": "seu",
+  "inicio": 64.4,
+  "fim": 64.48
+ },
+ {
+  "palavra": "sifão",
+  "inicio": 64.48,
+  "fim": 64.76
+ },
+ {
+  "palavra": "Glub",
+  "inicio": 64.88,
+  "fim": 65.36
+ },
+ {
+  "palavra": "E",
+  "inicio": 65.36,
+  "fim": 65.94
+ },
+ {
+  "palavra": "o",
+  "inicio": 65.94,
+  "fim": 66.02
+ },
+ {
+  "palavra": "cheiro",
+  "inicio": 66.02,
+  "fim": 66.2
+ },
+ {
+  "palavra": "volta",
+  "inicio": 66.2,
+  "fim": 66.46
+ },
+ {
+  "palavra": "E",
+  "inicio": 66.46,
+  "fim": 67.04
+ },
+ {
+  "palavra": "o",
+  "inicio": 67.04,
+  "fim": 67.12
+ },
+ {
+  "palavra": "pedreiro",
+  "inicio": 67.12,
+  "fim": 67.46
+ },
+ {
+  "palavra": "diz",
+  "inicio": 67.46,
+  "fim": 67.66
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 68.04,
+  "fim": 68.44
+ },
+ {
+  "palavra": "que",
+  "inicio": 68.44,
+  "fim": 68.6
+ },
+ {
+  "palavra": "eu",
+  "inicio": 68.6,
+  "fim": 68.66
+ },
+ {
+  "palavra": "resolvo",
+  "inicio": 68.66,
+  "fim": 69.12
+ },
+ {
+  "palavra": "E",
+  "inicio": 69.12,
+  "fim": 69.64
+ },
+ {
+  "palavra": "proíbe",
+  "inicio": 69.64,
+  "fim": 70.02
+ },
+ {
+  "palavra": "o",
+  "inicio": 70.02,
+  "fim": 70.1
+ },
+ {
+  "palavra": "vizinho",
+  "inicio": 70.1,
+  "fim": 70.36
+ },
+ {
+  "palavra": "de",
+  "inicio": 70.36,
+  "fim": 70.44
+ },
+ {
+  "palavra": "dar",
+  "inicio": 70.44,
+  "fim": 70.56
+ },
+ {
+  "palavra": "descarga",
+  "inicio": 70.56,
+  "fim": 71.0
+ },
+ {
+  "palavra": "Então",
+  "inicio": 71.0,
+  "fim": 71.86
+ },
+ {
+  "palavra": "você",
+  "inicio": 71.86,
+  "fim": 72.12
+ },
+ {
+  "palavra": "liga",
+  "inicio": 72.12,
+  "fim": 72.26
+ },
+ {
+  "palavra": "um",
+  "inicio": 72.26,
+  "fim": 72.38
+ },
+ {
+  "palavra": "cano",
+  "inicio": 72.38,
+  "fim": 72.58
+ },
+ {
+  "palavra": "extra",
+  "inicio": 72.58,
+  "fim": 72.92
+ },
+ {
+  "palavra": "que",
+  "inicio": 73.04,
+  "fim": 73.32
+ },
+ {
+  "palavra": "sobe",
+  "inicio": 73.32,
+  "fim": 73.52
+ },
+ {
+  "palavra": "até",
+  "inicio": 73.52,
+  "fim": 73.64
+ },
+ {
+  "palavra": "pelo",
+  "inicio": 73.64,
+  "fim": 73.78
+ },
+ {
+  "palavra": "menos",
+  "inicio": 73.78,
+  "fim": 73.96
+ },
+ {
+  "palavra": "trinta",
+  "inicio": 73.96,
+  "fim": 74.38
+ },
+ {
+  "palavra": "centímetros",
+  "inicio": 74.38,
+  "fim": 74.96
+ },
+ {
+  "palavra": "acima",
+  "inicio": 74.96,
+  "fim": 75.28
+ },
+ {
+  "palavra": "do",
+  "inicio": 75.28,
+  "fim": 75.42
+ },
+ {
+  "palavra": "telhado",
+  "inicio": 75.42,
+  "fim": 75.76
+ },
+ {
+  "palavra": "Agora",
+  "inicio": 75.76,
+  "fim": 76.54
+ },
+ {
+  "palavra": "quando",
+  "inicio": 76.54,
+  "fim": 76.78
+ },
+ {
+  "palavra": "a",
+  "inicio": 76.78,
+  "fim": 76.9
+ },
+ {
+  "palavra": "água",
+  "inicio": 76.9,
+  "fim": 77.02
+ },
+ {
+  "palavra": "desce",
+  "inicio": 77.02,
+  "fim": 77.52
+ },
+ {
+  "palavra": "o",
+  "inicio": 77.76,
+  "fim": 77.94
+ },
+ {
+  "palavra": "ar",
+  "inicio": 77.94,
+  "fim": 78.02
+ },
+ {
+  "palavra": "entra",
+  "inicio": 78.02,
+  "fim": 78.2
+ },
+ {
+  "palavra": "por",
+  "inicio": 78.2,
+  "fim": 78.38
+ },
+ {
+  "palavra": "cima",
+  "inicio": 78.38,
+  "fim": 78.72
+ },
+ {
+  "palavra": "e",
+  "inicio": 78.72,
+  "fim": 79.04
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 79.04,
+  "fim": 79.26
+ },
+ {
+  "palavra": "rouba",
+  "inicio": 79.26,
+  "fim": 79.62
+ },
+ {
+  "palavra": "a",
+  "inicio": 79.62,
+  "fim": 79.72
+ },
+ {
+  "palavra": "água",
+  "inicio": 79.72,
+  "fim": 79.84
+ },
+ {
+  "palavra": "do",
+  "inicio": 79.84,
+  "fim": 79.98
+ },
+ {
+  "palavra": "seu",
+  "inicio": 79.98,
+  "fim": 80.08
+ },
+ {
+  "palavra": "sifão",
+  "inicio": 80.08,
+  "fim": 80.38
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 80.38,
+  "fim": 81.18
+ },
+ {
+  "palavra": "é",
+  "inicio": 81.18,
+  "fim": 81.42
+ },
+ {
+  "palavra": "o",
+  "inicio": 81.42,
+  "fim": 81.5
+ },
+ {
+  "palavra": "tubo",
+  "inicio": 81.5,
+  "fim": 81.84
+ },
+ {
+  "palavra": "de",
+  "inicio": 81.84,
+  "fim": 81.9
+ },
+ {
+  "palavra": "ventilação",
+  "inicio": 81.9,
+  "fim": 82.44
+ },
+ {
+  "palavra": "Aquele",
+  "inicio": 82.76,
+  "fim": 83.12
+ },
+ {
+  "palavra": "cano",
+  "inicio": 83.12,
+  "fim": 83.44
+ },
+ {
+  "palavra": "no",
+  "inicio": 83.44,
+  "fim": 83.54
+ },
+ {
+  "palavra": "telhado",
+  "inicio": 83.54,
+  "fim": 83.92
+ },
+ {
+  "palavra": "que",
+  "inicio": 83.92,
+  "fim": 84.04
+ },
+ {
+  "palavra": "parece",
+  "inicio": 84.04,
+  "fim": 84.22
+ },
+ {
+  "palavra": "não",
+  "inicio": 84.22,
+  "fim": 84.38
+ },
+ {
+  "palavra": "fazer",
+  "inicio": 84.38,
+  "fim": 84.54
+ },
+ {
+  "palavra": "nada",
+  "inicio": 84.54,
+  "fim": 84.84
+ },
+ {
+  "palavra": "E",
+  "inicio": 85.38,
+  "fim": 85.64
+ },
+ {
+  "palavra": "agora",
+  "inicio": 85.64,
+  "fim": 85.86
+ },
+ {
+  "palavra": "vem",
+  "inicio": 85.86,
+  "fim": 86.02
+ },
+ {
+  "palavra": "a",
+  "inicio": 86.02,
+  "fim": 86.1
+ },
+ {
+  "palavra": "parte",
+  "inicio": 86.1,
+  "fim": 86.24
+ },
+ {
+  "palavra": "que",
+  "inicio": 86.24,
+  "fim": 86.38
+ },
+ {
+  "palavra": "quase",
+  "inicio": 86.38,
+  "fim": 86.58
+ },
+ {
+  "palavra": "ninguém",
+  "inicio": 86.58,
+  "fim": 86.88
+ },
+ {
+  "palavra": "sabe",
+  "inicio": 86.88,
+  "fim": 87.32
+ },
+ {
+  "palavra": "A",
+  "inicio": 87.32,
+  "fim": 88.04
+ },
+ {
+  "palavra": "pia",
+  "inicio": 88.04,
+  "fim": 88.22
+ },
+ {
+  "palavra": "da",
+  "inicio": 88.22,
+  "fim": 88.34
+ },
+ {
+  "palavra": "cozinha",
+  "inicio": 88.34,
+  "fim": 88.62
+ },
+ {
+  "palavra": "manda",
+  "inicio": 88.62,
+  "fim": 88.88
+ },
+ {
+  "palavra": "gordura",
+  "inicio": 88.88,
+  "fim": 89.26
+ },
+ {
+  "palavra": "quente",
+  "inicio": 89.26,
+  "fim": 89.58
+ },
+ {
+  "palavra": "pro",
+  "inicio": 89.58,
+  "fim": 89.74
+ },
+ {
+  "palavra": "cano",
+  "inicio": 89.74,
+  "fim": 90.08
+ },
+ {
+  "palavra": "No",
+  "inicio": 90.08,
+  "fim": 90.54
+ },
+ {
+  "palavra": "cano",
+  "inicio": 90.54,
+  "fim": 90.76
+ },
+ {
+  "palavra": "frio",
+  "inicio": 90.76,
+  "fim": 91.02
+ },
+ {
+  "palavra": "ela",
+  "inicio": 91.02,
+  "fim": 91.32
+ },
+ {
+  "palavra": "endurece",
+  "inicio": 91.32,
+  "fim": 91.8
+ },
+ {
+  "palavra": "gruda",
+  "inicio": 91.98,
+  "fim": 92.32
+ },
+ {
+  "palavra": "na",
+  "inicio": 92.32,
+  "fim": 92.46
+ },
+ {
+  "palavra": "parede",
+  "inicio": 92.46,
+  "fim": 92.94
+ },
+ {
+  "palavra": "e",
+  "inicio": 92.94,
+  "fim": 93.28
+ },
+ {
+  "palavra": "com",
+  "inicio": 93.28,
+  "fim": 93.42
+ },
+ {
+  "palavra": "os",
+  "inicio": 93.42,
+  "fim": 93.56
+ },
+ {
+  "palavra": "anos",
+  "inicio": 93.56,
+  "fim": 93.76
+ },
+ {
+  "palavra": "fecha",
+  "inicio": 93.76,
+  "fim": 94.24
+ },
+ {
+  "palavra": "tudo",
+  "inicio": 94.24,
+  "fim": 94.6
+ },
+ {
+  "palavra": "por",
+  "inicio": 94.6,
+  "fim": 94.82
+ },
+ {
+  "palavra": "dentro",
+  "inicio": 94.82,
+  "fim": 95.18
+ },
+ {
+  "palavra": "E",
+  "inicio": 95.18,
+  "fim": 95.86
+ },
+ {
+  "palavra": "o",
+  "inicio": 95.86,
+  "fim": 95.94
+ },
+ {
+  "palavra": "pedreiro",
+  "inicio": 95.94,
+  "fim": 96.3
+ },
+ {
+  "palavra": "disse",
+  "inicio": 96.3,
+  "fim": 96.56
+ },
+ {
+  "palavra": "deixa",
+  "inicio": 97.02,
+  "fim": 97.3
+ },
+ {
+  "palavra": "que",
+  "inicio": 97.3,
+  "fim": 97.52
+ },
+ {
+  "palavra": "eu",
+  "inicio": 97.52,
+  "fim": 97.58
+ },
+ {
+  "palavra": "resolvo",
+  "inicio": 97.58,
+  "fim": 98.14
+ },
+ {
+  "palavra": "E",
+  "inicio": 98.14,
+  "fim": 98.6
+ },
+ {
+  "palavra": "troca",
+  "inicio": 98.6,
+  "fim": 98.86
+ },
+ {
+  "palavra": "por",
+  "inicio": 98.86,
+  "fim": 99.02
+ },
+ {
+  "palavra": "um",
+  "inicio": 99.02,
+  "fim": 99.12
+ },
+ {
+  "palavra": "cano",
+  "inicio": 99.12,
+  "fim": 99.28
+ },
+ {
+  "palavra": "mais",
+  "inicio": 99.28,
+  "fim": 99.42
+ },
+ {
+  "palavra": "grosso",
+  "inicio": 99.42,
+  "fim": 100.26
+ },
+ {
+  "palavra": "Que",
+  "inicio": 100.26,
+  "fim": 100.48
+ },
+ {
+  "palavra": "entope",
+  "inicio": 100.48,
+  "fim": 100.76
+ },
+ {
+  "palavra": "um",
+  "inicio": 100.76,
+  "fim": 100.98
+ },
+ {
+  "palavra": "pouco",
+  "inicio": 100.98,
+  "fim": 101.12
+ },
+ {
+  "palavra": "mais",
+  "inicio": 101.12,
+  "fim": 101.3
+ },
+ {
+  "palavra": "devagar",
+  "inicio": 101.3,
+  "fim": 101.68
+ },
+ {
+  "palavra": "Então",
+  "inicio": 102.3,
+  "fim": 102.56
+ },
+ {
+  "palavra": "antes",
+  "inicio": 102.56,
+  "fim": 102.88
+ },
+ {
+  "palavra": "do",
+  "inicio": 102.88,
+  "fim": 103.06
+ },
+ {
+  "palavra": "esgoto",
+  "inicio": 103.06,
+  "fim": 103.36
+ },
+ {
+  "palavra": "você",
+  "inicio": 103.36,
+  "fim": 103.62
+ },
+ {
+  "palavra": "coloca",
+  "inicio": 103.62,
+  "fim": 103.82
+ },
+ {
+  "palavra": "uma",
+  "inicio": 103.82,
+  "fim": 104.06
+ },
+ {
+  "palavra": "caixa",
+  "inicio": 104.06,
+  "fim": 104.38
+ },
+ {
+  "palavra": "onde",
+  "inicio": 104.38,
+  "fim": 104.52
+ },
+ {
+  "palavra": "a",
+  "inicio": 104.52,
+  "fim": 104.6
+ },
+ {
+  "palavra": "água",
+  "inicio": 104.6,
+  "fim": 104.72
+ },
+ {
+  "palavra": "descansa",
+  "inicio": 104.72,
+  "fim": 105.22
+ },
+ {
+  "palavra": "A",
+  "inicio": 105.22,
+  "fim": 105.84
+ },
+ {
+  "palavra": "gordura",
+  "inicio": 105.84,
+  "fim": 106.14
+ },
+ {
+  "palavra": "boia",
+  "inicio": 106.14,
+  "fim": 106.62
+ },
+ {
+  "palavra": "e",
+  "inicio": 106.62,
+  "fim": 106.82
+ },
+ {
+  "palavra": "fica",
+  "inicio": 106.82,
+  "fim": 106.94
+ },
+ {
+  "palavra": "presa",
+  "inicio": 106.94,
+  "fim": 107.22
+ },
+ {
+  "palavra": "em",
+  "inicio": 107.22,
+  "fim": 107.32
+ },
+ {
+  "palavra": "cima",
+  "inicio": 107.32,
+  "fim": 107.6
+ },
+ {
+  "palavra": "Só",
+  "inicio": 107.66,
+  "fim": 108.28
+ },
+ {
+  "palavra": "a",
+  "inicio": 108.28,
+  "fim": 108.38
+ },
+ {
+  "palavra": "água",
+  "inicio": 108.38,
+  "fim": 108.54
+ },
+ {
+  "palavra": "segue",
+  "inicio": 108.54,
+  "fim": 108.84
+ },
+ {
+  "palavra": "Essa",
+  "inicio": 108.84,
+  "fim": 109.68
+ },
+ {
+  "palavra": "é",
+  "inicio": 109.68,
+  "fim": 109.84
+ },
+ {
+  "palavra": "a",
+  "inicio": 109.84,
+  "fim": 109.92
+ },
+ {
+  "palavra": "caixa",
+  "inicio": 109.92,
+  "fim": 110.18
+ },
+ {
+  "palavra": "de",
+  "inicio": 110.18,
+  "fim": 110.3
+ },
+ {
+  "palavra": "gordura",
+  "inicio": 110.3,
+  "fim": 110.72
+ },
+ {
+  "palavra": "E",
+  "inicio": 110.72,
+  "fim": 111.5
+ },
+ {
+  "palavra": "alguém",
+  "inicio": 111.5,
+  "fim": 111.64
+ },
+ {
+  "palavra": "precisa",
+  "inicio": 111.64,
+  "fim": 111.9
+ },
+ {
+  "palavra": "limpar",
+  "inicio": 111.9,
+  "fim": 112.3
+ },
+ {
+  "palavra": "ela",
+  "inicio": 112.3,
+  "fim": 112.42
+ },
+ {
+  "palavra": "de",
+  "inicio": 112.42,
+  "fim": 112.52
+ },
+ {
+  "palavra": "vez",
+  "inicio": 112.52,
+  "fim": 112.6
+ },
+ {
+  "palavra": "em",
+  "inicio": 112.6,
+  "fim": 112.7
+ },
+ {
+  "palavra": "quando",
+  "inicio": 112.7,
+  "fim": 113.2
+ },
+ {
+  "palavra": "Esse",
+  "inicio": 113.2,
+  "fim": 113.68
+ },
+ {
+  "palavra": "alguém",
+  "inicio": 113.68,
+  "fim": 114.0
+ },
+ {
+  "palavra": "é",
+  "inicio": 114.0,
+  "fim": 114.4
+ },
+ {
+  "palavra": "você",
+  "inicio": 114.4,
+  "fim": 115.2
+ },
+ {
+  "palavra": "Então",
+  "inicio": 115.2,
+  "fim": 115.68
+ },
+ {
+  "palavra": "se",
+  "inicio": 115.68,
+  "fim": 115.88
+ },
+ {
+  "palavra": "o",
+  "inicio": 115.88,
+  "fim": 116.0
+ },
+ {
+  "palavra": "seu",
+  "inicio": 116.0,
+  "fim": 116.05
+ },
+ {
+  "palavra": "banheiro",
+  "inicio": 116.04,
+  "fim": 116.26
+ },
+ {
+  "palavra": "fede",
+  "inicio": 116.26,
+  "fim": 116.74
+ },
+ {
+  "palavra": "antes",
+  "inicio": 116.74,
+  "fim": 117.0
+ },
+ {
+  "palavra": "de",
+  "inicio": 117.0,
+  "fim": 117.18
+ },
+ {
+  "palavra": "chamar",
+  "inicio": 117.18,
+  "fim": 117.46
+ },
+ {
+  "palavra": "o",
+  "inicio": 117.46,
+  "fim": 117.51
+ },
+ {
+  "palavra": "pedreiro",
+  "inicio": 117.48,
+  "fim": 117.92
+ },
+ {
+  "palavra": "joga",
+  "inicio": 117.96,
+  "fim": 118.34
+ },
+ {
+  "palavra": "um",
+  "inicio": 118.34,
+  "fim": 118.5
+ },
+ {
+  "palavra": "copo",
+  "inicio": 118.5,
+  "fim": 118.96
+ },
+ {
+  "palavra": "de",
+  "inicio": 118.96,
+  "fim": 119.04
+ },
+ {
+  "palavra": "água",
+  "inicio": 119.04,
+  "fim": 119.2
+ },
+ {
+  "palavra": "no",
+  "inicio": 119.2,
+  "fim": 119.32
+ },
+ {
+  "palavra": "ralo",
+  "inicio": 119.32,
+  "fim": 119.62
+ },
+ {
+  "palavra": "Se",
+  "inicio": 119.62,
+  "fim": 120.06
+ },
+ {
+  "palavra": "você",
+  "inicio": 120.06,
+  "fim": 120.26
+ },
+ {
+  "palavra": "já",
+  "inicio": 120.26,
+  "fim": 120.6
+ },
+ {
+  "palavra": "sabia",
+  "inicio": 120.6,
+  "fim": 120.94
+ },
+ {
+  "palavra": "disso",
+  "inicio": 120.94,
+  "fim": 121.3
+ },
+ {
+  "palavra": "comenta",
+  "inicio": 121.48,
+  "fim": 121.8
+ },
+ {
+  "palavra": "sifão",
+  "inicio": 121.8,
+  "fim": 122.07
+ },
+ {
+  "palavra": "Se",
+  "inicio": 122.36,
+  "fim": 122.68
+ },
+ {
+  "palavra": "não",
+  "inicio": 122.68,
+  "fim": 122.8
+ },
+ {
+  "palavra": "sabia",
+  "inicio": 122.8,
+  "fim": 123.12
+ },
+ {
+  "palavra": "comenta",
+  "inicio": 123.42,
+  "fim": 123.66
+ },
+ {
+  "palavra": "ovo",
+  "inicio": 123.66,
+  "fim": 123.96
+ }
+]

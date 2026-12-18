@@ -1,0 +1,290 @@
+[
+ {
+  "n": 1,
+  "texto": "Se você liga o vaso sanitário direto no cano do esgoto, o seu banheiro já funciona.",
+  "inicio": 0.0,
+  "fim": 3.64
+ },
+ {
+  "n": 2,
+  "texto": "Mas no dia seguinte a casa inteira cheira a ovo podre.",
+  "inicio": 3.64,
+  "fim": 7.68
+ },
+ {
+  "n": 3,
+  "texto": "É o gás do esgoto da rua, subindo pelo cano direto pro seu banheiro.",
+  "inicio": 7.68,
+  "fim": 11.4
+ },
+ {
+  "n": 4,
+  "texto": "E o pedreiro diz: deixa que eu resolvo.",
+  "inicio": 11.4,
+  "fim": 13.9
+ },
+ {
+  "n": 5,
+  "texto": "Ele tampa o cano com uma rolha.",
+  "inicio": 14.04,
+  "fim": 16.08
+ },
+ {
+  "n": 6,
+  "texto": "O gás não sobe.",
+  "inicio": 16.08,
+  "fim": 17.26
+ },
+ {
+  "n": 7,
+  "texto": "Mas também não desce mais nada.",
+  "inicio": 17.52,
+  "fim": 19.32
+ },
+ {
+  "n": 8,
+  "texto": "Então você faz uma curva no cano, em formato de U.",
+  "inicio": 19.9,
+  "fim": 22.42
+ },
+ {
+  "n": 9,
+  "texto": "A água que sobra fica parada no fundo da curva, e vira uma tampa.",
+  "inicio": 22.9,
+  "fim": 26.5
+ },
+ {
+  "n": 10,
+  "texto": "O que você joga passa direto.",
+  "inicio": 26.5,
+  "fim": 27.98
+ },
+ {
+  "n": 11,
+  "texto": "Mas o gás não atravessa a água.",
+  "inicio": 28.16,
+  "fim": 30.14
+ },
+ {
+  "n": 12,
+  "texto": "E bastam cinco centímetros de água pra segurar o esgoto da cidade inteira.",
+  "inicio": 30.14,
+  "fim": 34.14
+ },
+ {
+  "n": 13,
+  "texto": "Esse é o sifão.",
+  "inicio": 34.14,
+  "fim": 35.78
+ },
+ {
+  "n": 14,
+  "texto": "É por isso que sempre tem água no fundo do vaso.",
+  "inicio": 36.22,
+  "fim": 38.14
+ },
+ {
+  "n": 15,
+  "texto": "O sifão já vem dentro dele.",
+  "inicio": 38.14,
+  "fim": 39.76
+ },
+ {
+  "n": 16,
+  "texto": "Mas você viaja um mês, e quando volta, o cheiro voltou.",
+  "inicio": 39.84,
+  "fim": 43.54
+ },
+ {
+  "n": 17,
+  "texto": "A água do sifão do ralo evaporou.",
+  "inicio": 43.54,
+  "fim": 45.76
+ },
+ {
+  "n": 18,
+  "texto": "A tampa sumiu.",
+  "inicio": 46.1,
+  "fim": 47.0
+ },
+ {
+  "n": 19,
+  "texto": "E o pedreiro disse: deixa que eu resolvo.",
+  "inicio": 47.0,
+  "fim": 49.62
+ },
+ {
+  "n": 20,
+  "texto": "E enche o ralo de cimento.",
+  "inicio": 49.62,
+  "fim": 51.3
+ },
+ {
+  "n": 21,
+  "texto": "Então você só joga um copo de água no ralo de vez em quando.",
+  "inicio": 51.82,
+  "fim": 54.7
+ },
+ {
+  "n": 22,
+  "texto": "Pronto, tampa nova.",
+  "inicio": 54.7,
+  "fim": 56.08
+ },
+ {
+  "n": 23,
+  "texto": "Agora alguém dá descarga no banheiro de cima.",
+  "inicio": 56.64,
+  "fim": 58.76
+ },
+ {
+  "n": 24,
+  "texto": "A água desce no cano feito com um pistão, e puxa o ar que está atrás dela.",
+  "inicio": 58.76,
+  "fim": 62.66
+ },
+ {
+  "n": 25,
+  "texto": "Essa sucção chupa a água do seu sifão.",
+  "inicio": 62.66,
+  "fim": 64.76
+ },
+ {
+  "n": 26,
+  "texto": "Glub.",
+  "inicio": 64.88,
+  "fim": 65.36
+ },
+ {
+  "n": 27,
+  "texto": "E o cheiro volta.",
+  "inicio": 65.36,
+  "fim": 66.46
+ },
+ {
+  "n": 28,
+  "texto": "E o pedreiro diz: deixa que eu resolvo.",
+  "inicio": 66.46,
+  "fim": 69.12
+ },
+ {
+  "n": 29,
+  "texto": "E proíbe o vizinho de dar descarga.",
+  "inicio": 69.12,
+  "fim": 71.0
+ },
+ {
+  "n": 30,
+  "texto": "Então você liga um cano extra, que sobe até pelo menos trinta centímetros acima do telhado.",
+  "inicio": 71.0,
+  "fim": 75.76
+ },
+ {
+  "n": 31,
+  "texto": "Agora, quando a água desce, o ar entra por cima, e ninguém rouba a água do seu sifão.",
+  "inicio": 75.76,
+  "fim": 80.38
+ },
+ {
+  "n": 32,
+  "texto": "Esse é o tubo de ventilação.",
+  "inicio": 80.38,
+  "fim": 82.44
+ },
+ {
+  "n": 33,
+  "texto": "Aquele cano no telhado que parece não fazer nada.",
+  "inicio": 82.76,
+  "fim": 84.84
+ },
+ {
+  "n": 34,
+  "texto": "E agora vem a parte que quase ninguém sabe.",
+  "inicio": 85.38,
+  "fim": 87.32
+ },
+ {
+  "n": 35,
+  "texto": "A pia da cozinha manda gordura quente pro cano.",
+  "inicio": 87.32,
+  "fim": 90.08
+ },
+ {
+  "n": 36,
+  "texto": "No cano frio, ela endurece, gruda na parede, e com os anos fecha tudo por dentro.",
+  "inicio": 90.08,
+  "fim": 95.18
+ },
+ {
+  "n": 37,
+  "texto": "E o pedreiro disse: deixa que eu resolvo.",
+  "inicio": 95.18,
+  "fim": 98.14
+ },
+ {
+  "n": 38,
+  "texto": "E troca por um cano mais grosso.",
+  "inicio": 98.14,
+  "fim": 100.26
+ },
+ {
+  "n": 39,
+  "texto": "Que entope um pouco mais devagar.",
+  "inicio": 100.26,
+  "fim": 101.68
+ },
+ {
+  "n": 40,
+  "texto": "Então, antes do esgoto, você coloca uma caixa onde a água descansa.",
+  "inicio": 102.3,
+  "fim": 105.22
+ },
+ {
+  "n": 41,
+  "texto": "A gordura boia e fica presa em cima.",
+  "inicio": 105.22,
+  "fim": 107.6
+ },
+ {
+  "n": 42,
+  "texto": "Só a água segue.",
+  "inicio": 107.66,
+  "fim": 108.84
+ },
+ {
+  "n": 43,
+  "texto": "Essa é a caixa de gordura.",
+  "inicio": 108.84,
+  "fim": 110.72
+ },
+ {
+  "n": 44,
+  "texto": "E alguém precisa limpar ela de vez em quando.",
+  "inicio": 110.72,
+  "fim": 113.2
+ },
+ {
+  "n": 45,
+  "texto": "Esse alguém é você.",
+  "inicio": 113.2,
+  "fim": 115.2
+ },
+ {
+  "n": 46,
+  "texto": "Então, se o seu banheiro fede, antes de chamar o pedreiro, joga um copo de água no ralo.",
+  "inicio": 115.2,
+  "fim": 119.62
+ },
+ {
+  "n": 47,
+  "texto": "Se você já sabia disso, comenta sifão.",
+  "inicio": 119.62,
+  "fim": 122.07
+ },
+ {
+  "n": 48,
+  "texto": "Se não sabia, comenta ovo.",
+  "inicio": 122.36,
+  "fim": 123.96
+ }
+]

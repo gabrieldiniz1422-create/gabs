@@ -1,0 +1,34 @@
+--- a/engine/player.js
++++ b/engine/player.js
+@@ -885,6 +885,20 @@
+   }
+   return ks[ks.length - 1][1];
+ }
++// keyframes de vetores [[t, [x,y,z]], ...]; suave = easing in-out entre chaves
++function chavesVec(ks, t, suave = true) {
++  if (t <= ks[0][0]) return ks[0][1];
++  for (let i = 1; i < ks.length; i++) {
++    if (t <= ks[i][0]) {
++      const [t0, v0] = ks[i - 1];
++      const [t1, v1] = ks[i];
++      let u = (t - t0) / Math.max(1e-6, t1 - t0);
++      if (suave) u = u * u * (3 - 2 * u);
++      return v0.map((a, j) => a + (v1[j] - a) * u);
++    }
++  }
++  return ks[ks.length - 1][1];
++}
+ const popBack = (x) => { const c = 1.70158; const k = x - 1; return 1 + (c + 1) * k * k * k + c * k * k; };
+ 
+ // ---------- legendas ----------
+--- a/engine/fluxos.js
++++ b/engine/fluxos.js
+@@ -25,6 +25,8 @@
+   eletricidade: { cores: ['#fff27a', '#7fd7ff', '#ffffff'], forma: 'gota', tam: 0.07, modo: 'caminho', vida: 1.0, basico: true, taxa: 28 },
+   luz: { cores: ['#fff6b0', '#ffe066'], forma: 'gota', tam: 0.09, modo: 'jato', vida: 0.9, opac: 0.8, basico: true, arco: 0 },
+   fagulha: { cores: ['#ffc14d', '#ff8a1f', '#fff0a0'], forma: 'gota', tam: 0.05, modo: 'jato', vida: 0.6, basico: true },
++  fedor: { cores: ['#8fbf4a', '#a3c95c', '#76a83a'], forma: 'nuvem', tam: 0.45, modo: 'sobe', vida: 2.6, opac: 0.6, sobe: 2.4, taxa: 8 },
++  gordura: { cores: ['#f2c94c', '#e8b931', '#f7d774'], forma: 'gota', tam: 0.09, modo: 'jato', vida: 0.8, opac: 0.95 },
+   fogo: { cores: ['#ffb020', '#ff6a00', '#ffd54a'], forma: 'nuvem', tam: 0.4, modo: 'sobe', vida: 0.7, basico: true, sobe: 1.8, taxa: 24 },
+ };
+ 
