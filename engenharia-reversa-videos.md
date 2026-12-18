@@ -96,3 +96,82 @@ Fecho: "Se o seu hamster morde a grade, ele não precisa de outra grade. Precisa
 4. **Animação** → movimentos simples (deslizar, piscar, balançar) + câmera passeando pelo cenário (pan/zoom), sem cortes secos.
 5. **Legenda** → auto-legenda palavra a palavra (CapCut "1 palavra" ou similar), branca com contorno; nomes de solução em amarelo maior.
 6. **Final** → cortar no meio de "E é por isso que…" para emendar no início.
+
+---
+
+## 7. Roteiros extras (mesma fórmula)
+
+### Roteiro 2 — Pia da cozinha com cheiro de esgoto · ~1:50 · cenário: cozinha
+
+| # | Fala | Tela / legenda destaque |
+|---|---|---|
+| 1 | Se você lavar a louça e jogar tudo pelo ralo, a sua pia já fica limpa. | Pia brilhando, prato limpo |
+| 2 | Mas uma semana depois, a água desce devagar e sobe um cheiro de esgoto. | Água parada, linhas verdes de fedor |
+| 3 | Não é o cano velho. É a gordura. | ❌ "cano velho?" |
+| 4 | Ela desce quente, esfria no cano e endurece igual vela. | Raio-x do cano, gordura branca grudando |
+| 5 | Então o óleo da fritura nunca vai pra pia. Ele vai pra uma garrafa PET. | Funil + garrafa, etiqueta "PET" |
+| 6 | Quando encher, você leva num ponto de coleta. | Garrafa na sacola |
+| 7 | Essa é a **garrafa do óleo**. | amarelo |
+| 8 | Mas mesmo assim o ralo vive com arroz e resto de comida. | Zoom no ralo cheio |
+| 9 | Então você põe uma peneirinha no ralo e esvazia no lixo depois de lavar. | Peneira encaixando |
+| 10 | Essa é a **peneira do ralo**. | amarelo |
+| 11 | E agora vem a parte que quase ninguém sabe. | Raio-x embaixo da pia |
+| 12 | Embaixo da pia tem uma curva no cano. Ela segura um pouco de água, que bloqueia o cheiro do esgoto. | Card "sifão", água azul na curva |
+| 13 | Quando ela entope, o cheiro sobe. | Curva preta, fedor subindo |
+| 14 | Então você põe um balde embaixo, desrosqueia a curva com a mão e lava. | Etiqueta "1x POR MÊS" |
+| 15 | Esse é o **sifão limpo**. | amarelo |
+| 16 | E uma vez por semana, você joga uma chaleira de água quente com detergente no ralo. | Chaleira, vapor |
+| 17 | Água quente, nunca fervendo se o cano for de plástico. | ❌ "fervendo" |
+| 18 | Esse é o **banho do cano**. | amarelo |
+| 19 | Então, se a sua pia fede, ela não precisa de perfume. Ela precisa de um cano sem gordura. Nunca jogue óleo na pia. E é por isso que… | Volta à cena 1 (loop) |
+
+### Roteiro 3 — Mofo na parede do quarto · ~2:00 · cenário: quarto
+
+| # | Fala | Tela / legenda destaque |
+|---|---|---|
+| 1 | Se você pintar a parede do quarto, ela já fica nova. | Rolo de tinta, parede branca |
+| 2 | Mas um mês depois, aparecem pontinhos pretos atrás do guarda-roupa. | Câmera atrás do móvel, manchas |
+| 3 | Não é sujeira. É mofo. E ele vive de umidade. | Card "mofo = fungo + água" |
+| 4 | Só que o guarda-roupa tá grudado na parede, e o ar não passa ali. | Setas de ar batendo e parando |
+| 5 | Então você afasta o móvel uns 10 centímetros da parede. | Etiqueta "10 cm" |
+| 6 | Esse é o **corredor de ar**. | amarelo |
+| 7 | Mas a mancha volta no canto do teto. | Zoom no canto |
+| 8 | Toda noite, você e quem dorme no quarto soltam água pela respiração. | Bolhinhas de vapor saindo da cama |
+| 9 | E com a janela fechada, essa água gruda na parede fria. | Gotas na parede |
+| 10 | Então você abre a janela pelo menos 15 minutos todo dia, de manhã. | Etiqueta "15 MIN", sol entrando |
+| 11 | Essa é a **janela da manhã**. | amarelo |
+| 12 | Mas em dia de chuva, você seca a roupa dentro do quarto. | Varal no quarto, vapor |
+| 13 | Uma máquina de roupa molhada solta quase dois litros de água no ar. | Etiqueta "≈ 2 LITROS" |
+| 14 | Então roupa molhada vai pra área de serviço ou banheiro, com a janela aberta. Nunca no quarto. | ❌ varal no quarto |
+| 15 | Esse é o **varal fora do quarto**. | amarelo |
+| 16 | E o mofo que já está lá não sai com pano úmido. Ele só espalha. | Pano espalhando mancha |
+| 17 | Então você mistura uma parte de água sanitária pra três de água, usa luva e aplica com borrifador. | Etiqueta "1 : 3", luvas |
+| 18 | Água sanitária, nunca junto com vinagre ou outro produto. | ❌ misturas |
+| 19 | Essa é a **limpeza de choque**. | amarelo |
+| 20 | Então, se sua parede tem mofo, ela não precisa de tinta nova. Ela precisa de ar. Nunca cole móvel na parede fria. E é por isso que… | Volta à cena 1 (loop) |
+
+### Roteiro 4 — Verdura que estraga na geladeira · ~1:50 · cenário: cozinha/geladeira
+
+| # | Fala | Tela / legenda destaque |
+|---|---|---|
+| 1 | Se você colocar as compras na geladeira, a comida já está protegida. | Geladeira lotada, porta fechando |
+| 2 | Mas três dias depois, a alface está murcha e melada. | Alface derretendo |
+| 3 | Não é a geladeira ruim. É a água parada na folha. | ❌ "geladeira ruim?" |
+| 4 | Então você lava, seca bem e guarda num pote com papel toalha no fundo. | Pote + papel, etiqueta "SECA" |
+| 5 | O papel puxa a umidade, e a folha dura até uma semana. | Etiqueta "7 DIAS" |
+| 6 | Esse é o **pote seco**. | amarelo |
+| 7 | Mas o tomate e o pepino do lado amolecem rápido também. | Zoom na gaveta |
+| 8 | A banana e a maçã que estão juntas soltam um gás que faz tudo amadurecer mais rápido. | Raio-x: nuvem de gás saindo da fruta |
+| 9 | Então fruta madura fica longe das folhas. | Separando em duas gavetas |
+| 10 | Essa é a **gaveta separada**. | amarelo |
+| 11 | E agora vem a parte que quase ninguém sabe. | Termômetro aparecendo |
+| 12 | A porta é a parte mais quente da geladeira. Ela abre e fecha o dia todo. | Termômetro subindo na porta |
+| 13 | Então leite e ovo vão pra dentro, nas prateleiras. Na porta, só água e molho. | Leite saindo da porta |
+| 14 | Essa é a **porta só de molho**. | amarelo |
+| 15 | Mas a geladeira está tão cheia que o ar gelado não circula. | Setas de ar presas |
+| 16 | Então você deixa espaço entre os potes e não encosta nada no fundo. | Prateleira com espaço |
+| 17 | Essa é a **geladeira que respira**. | amarelo |
+| 18 | Então, se a sua verdura estraga rápido, ela não precisa de outra geladeira. Ela precisa de lugar certo. Nunca guarde folha molhada. E é por isso que… | Volta à cena 1 (loop) |
+
+### Ideias de próximos temas (mesmo formato)
+- Roupa preta desbotando · Panela queimada · Ferro de passar com mancha · Formiga na cozinha · Box do banheiro com crosta branca · Colchão com cheiro · Tábua de corte com cheiro · Máquina de lavar fedendo
